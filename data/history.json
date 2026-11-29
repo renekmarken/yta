@@ -1,98 +1,6 @@
 [
  {
   "date": "2026-10-14",
-  "url": "whitescreen:deleted-video-162122-0",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Deleted Video]",
-  "title_base": "[Deleted Video]",
-  "format": "error",
-  "comment_word": "GOODBYE",
-  "hook": [
-   "This video is getting deleted the exact moment it hits 3,000 likes.",
-   "That means every single like brings it closer to being gone forever.",
-   "Most creators want their videos to stay up..."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "character",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-14",
-  "url": "whitescreen:unlisted-video-162122-1",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Unlisted Video]",
-  "title_base": "[Unlisted Video]",
-  "format": "error",
-  "comment_word": "RECOMMENDED",
-  "hook": [
-   "This video was never supposed to show up in your feed.",
-   "I set it to unlisted earlier today, so nobody should find it without a direct link.",
-   "Yet somehow... you're watching it right now."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "error_glow",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-14",
-  "url": "whitescreen:don-t-be-the-1st-person-to-comment-162122-2",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "Don't Be The 1st Person To Comment",
-  "title_base": "Don't Be The 1st Person To Comment",
-  "format": "dare",
-  "comment_word": "NOT FIRST",
-  "hook": [
-   "Everybody wants to be the very first person to leave a comment on a new video.",
-   "But for this specific video... I actually don't want you to be the first.",
-   "In fact, let's see if you can hold back and wait until someone else does it."
-  ],
-  "theme": {
-   "thumbs": [
-    "character",
-    "headline",
-    "white"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-14",
-  "url": "whitescreen:only-verified-youtubers-can-comment-162122-3",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "Only Verified YouTubers Can Comment",
-  "title_base": "Only Verified YouTubers Can Comment",
-  "format": "only",
-  "comment_word": "VERIFIED",
-  "hook": [
-   "I made a rule that only verified YouTubers can comment on this video...",
-   "Or at least, that's what I'm telling the algorithm.",
-   "Most of you watching right now aren't even verified."
-  ],
-  "theme": {
-   "thumbs": [
-    "character",
-    "ui",
-    "headline"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-14",
   "url": "whitescreen:don-t-pause-this-video-162122-4",
   "brand": "",
   "kind": "whitescreen",
@@ -10980,5 +10888,97 @@
    ]
   },
   "youtube": "https://youtu.be/v_Y8ngmHdtU"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:deleted-video-034306-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Video]",
+  "title_base": "[Deleted Video]",
+  "format": "error",
+  "comment_word": "I WAS HERE",
+  "hook": [
+   "This video is disappearing in less than twenty four hours.",
+   "So if you managed to find it right now...",
+   "you are seriously early."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/C8PMi5MJmi8"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:this-video-has-1-comment-034306-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 1 Comment",
+  "title_base": "This Video Has 1 Comment",
+  "format": "count",
+  "comment_word": "SECOND",
+  "hook": [
+   "Right now, this video has exactly 1 comment.",
+   "It's a comment from me, and my goal is to keep it pinned at the top forever.",
+   "I'm running a 24-hour experiment to see how many people can find this video while the numbers are still tiny."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/epW_80abzDU"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:face-reveal-034306-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal...",
+  "title_base": "Face Reveal...",
+  "format": "reveal",
+  "comment_word": "REVEAL IT",
+  "hook": [
+   "I promised myself I’d never do this.",
+   "But everybody keeps asking who’s really behind this screen.",
+   "So I’m making one serious deal before December arrives."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/A6Z-yuXIDMw"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:this-video-won-t-get-1-000-comments-034306-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1,000 Comments",
+  "title_base": "This Video Won't Get 1,000 Comments",
+  "format": "goal",
+  "comment_word": "1000",
+  "hook": [
+   "I'm running a fast comment challenge right now.",
+   "Somebody told me this video won't get one thousand comments before tomorrow.",
+   "They said it's completely impossible for a small video like this."
+  ],
+  "theme": {
+   "thumbs": [
+    "crossed",
+    "tile-red-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/ZfTJQ8Cd7XU"
  }
 ]
