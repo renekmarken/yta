@@ -1,52 +1,6 @@
 [
  {
   "date": "2026-10-20",
-  "url": "whitescreen:removed-video-173351-0",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Removed Video]",
-  "title_base": "[Removed Video]",
-  "format": "error",
-  "comment_word": "GONE",
-  "hook": [
-   "This video is getting removed from the channel very soon.",
-   "And honestly... I wasn't even supposed to post it today.",
-   "The removal timer is already running out in the background."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "character",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-20",
-  "url": "whitescreen:this-video-will-be-deleted-tomorrow-173351-1",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Will Be Deleted Tomorrow",
-  "title_base": "This Video Will Be Deleted Tomorrow",
-  "format": "deadline",
-  "comment_word": "GOODBYE",
-  "hook": [
-   "This video is getting permanently deleted tomorrow.",
-   "So if you are watching this right now, you found it just in time.",
-   "I am not making it private or unlisted..."
-  ],
-  "theme": {
-   "thumbs": [
-    "headline",
-    "character",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-20",
   "url": "whitescreen:this-video-has-1-comment-173351-2",
   "brand": "",
   "kind": "whitescreen",
@@ -10980,5 +10934,51 @@
    ]
   },
   "youtube": "https://youtu.be/4KsdHZ9Tj0Q"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:only-you-can-watch-this-video-210019-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only You Can Watch This Video",
+  "title_base": "Only You Can Watch This Video",
+  "format": "only",
+  "comment_word": "ONLY ME",
+  "hook": [
+   "This video isn't meant for everyone...",
+   "In fact, right now, only you are supposed to be watching this exact link.",
+   "It's a tiny test to see who finds it before it gets completely locked."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility",
+    "tile-red-visibility",
+    "emoji-eye"
+   ]
+  },
+  "youtube": "https://youtu.be/mP_Dp6uZeK4"
+ },
+ {
+  "date": "2026-11-29",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-210019-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "PROVE IT",
+  "hook": [
+   "Statistically speaking, this video will never reach one million views.",
+   "A plain white screen is definitely not supposed to go viral.",
+   "Everyone says it's impossible... but I want to test that theory."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/NYmT3c_DMEo"
  }
 ]
