@@ -1,122 +1,5 @@
 [
  {
-  "date": "2026-10-20",
-  "url": "whitescreen:cursed-video-173351-6",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Cursed Video]",
-  "title_base": "[Cursed Video]",
-  "format": "error",
-  "comment_word": "IMMUNE",
-  "hook": [
-   "If this video appeared on your feed right now, do not swipe away.",
-   "People are saying this is the most cursed video on YouTube today.",
-   "The rumor is that if you watch it and just scroll past without doing anything..."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "error_glow",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-20",
-  "url": "whitescreen:i-m-deleting-this-in-2-days-173351-7",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "I'm Deleting This in 2 Days...",
-  "title_base": "I'm Deleting This in 2 Days...",
-  "format": "deadline",
-  "comment_word": "2 DAYS",
-  "hook": [
-   "I'm actually deleting this video in 2 days...",
-   "So if you're watching it right now, you found it just in time.",
-   "Before it disappears completely, I want to see who made it here."
-  ],
-  "theme": {
-   "thumbs": [
-    "headline",
-    "ui",
-    "icon"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-22",
-  "url": "https://blacksmith.sh",
-  "brand": "Blacksmith",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Blacksmith: $0.004/Min CI, But What's the Catch?",
-  "youtube": null,
-  "format": "red_flags",
-  "opener": "So their site says it's the absolute fastest way to run your GitHub Actions, promising a dead simple drop-in replacement",
-  "title_style": "scam",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "number/magenta/scam",
-    "yes_no/ocean/worth",
-    "split/crimson/expect"
-   ]
-  }
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:first-comment-gets-pinned-223838-0",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "First Comment Gets Pinned",
-  "title_base": "First Comment Gets Pinned",
-  "format": "pin",
-  "comment_word": "FIRST",
-  "hook": [
-   "I want to see who is actually watching this video right now.",
-   "Because whoever manages to leave the very first comment on this video...",
-   "Is going to get their comment pinned right at the very top."
-  ],
-  "theme": {
-   "thumbs": [
-    "ui",
-    "character",
-    "headline"
-   ]
-  },
-  "youtube": null
- },
- {
   "date": "2026-10-26",
   "url": "whitescreen:this-video-has-0-likes-and-0-comments-223838-1",
   "brand": "",
@@ -10980,5 +10863,97 @@
    ]
   },
   "youtube": "https://youtu.be/SNWlm3F72fk"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "whitescreen:face-reveal-121739-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal...",
+  "title_base": "Face Reveal...",
+  "format": "reveal",
+  "comment_word": "REVEAL IT",
+  "hook": [
+   "I promised myself I’d never do this.",
+   "But everybody keeps asking who’s really behind this screen.",
+   "So I’m making one final deal before December arrives."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/-CNWNjTlSrI"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "whitescreen:video-unavailable-121739-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "BYPASS",
+  "hook": [
+   "You probably clicked this link thinking something went wrong.",
+   "Or maybe you saw that dreaded black screen pop up right in front of you.",
+   "Most people just close the tab and move on instantly without a second thought."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/dX5HwaNYuGc"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "whitescreen:deleted-video-121739-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Video]",
+  "title_base": "[Deleted Video]",
+  "format": "error",
+  "comment_word": "STAYED UNTIL THE END",
+  "hook": [
+   "This video is getting deleted in exactly twelve hours.",
+   "So if you managed to find it right now...",
+   "you are seriously early."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/X2zRfpMnSMk"
+ },
+ {
+  "date": "2026-11-30",
+  "url": "whitescreen:face-reveal-final-chance-121739-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal Final Chance...",
+  "title_base": "Face Reveal Final Chance...",
+  "format": "reveal",
+  "comment_word": "FACE REVEAL",
+  "hook": [
+   "I'm giving this specific video just 48 hours.",
+   "If it hits 12,000 likes by then, I will finally do the face reveal.",
+   "No more delays and no more changing the rules."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/Lis5W0FWEAo"
  }
 ]
