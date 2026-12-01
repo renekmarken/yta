@@ -1,97 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "url": "whitescreen:this-video-won-t-get-1-million-views-223838-5",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Won't Get 1 Million Views",
-  "title_base": "This Video Won't Get 1 Million Views",
-  "format": "goal",
-  "comment_word": "ONE MILLION",
-  "hook": [
-   "Most people are going to scroll right past this video...",
-   "because they think it's impossible to reach one million views.",
-   "And honestly... they're probably right."
-  ],
-  "theme": {
-   "thumbs": [
-    "white",
-    "headline",
-    "icon"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:this-video-has-0-likes-223838-6",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Has 0 Likes",
-  "title_base": "This Video Has 0 Likes",
-  "format": "count",
-  "comment_word": "FIRST 10K",
-  "hook": [
-   "Look at the like button right now...",
-   "Does it still say zero?",
-   "If it does, you've found this video at the absolute rarest moment possible."
-  ],
-  "theme": {
-   "thumbs": [
-    "ui",
-    "white",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:unlisted-video-223838-7",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Unlisted Video]",
-  "title_base": "[Unlisted Video]",
-  "format": "error",
-  "comment_word": "RECOMMENDED",
-  "hook": [
-   "This video was never supposed to show up in your feed.",
-   "I set it to unlisted earlier today.",
-   "So nobody should find it without a direct link."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "error_glow",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:private-video-142646-0",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Private Video]",
-  "title_base": "[Private Video]",
-  "format": "error",
-  "comment_word": "TIME CAPSULE",
-  "hook": [
-   "This video is going private in just a few hours.",
-   "So if you managed to find it right now... you are one of the very few.",
-   "Before I lock this away and nobody else can watch it..."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "character",
-    "error_glow"
-   ]
-  },
-  "youtube": null
- },
- {
   "date": "2026-10-31",
   "url": "whitescreen:i-will-heart-every-comment-142646-1",
   "brand": "",
@@ -10955,5 +10863,97 @@
    ]
   },
   "youtube": "https://youtu.be/7Oy7TGfvCS8"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-195247-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "ONE MILLION",
+  "hook": [
+   "There's zero chance this video gets 1 million views.",
+   "It's just a blank screen with my voice.",
+   "But I made a bet that this will never reach 1 million before January."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/dwSopXcECVg"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:hidden-video-195247-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Hidden Video]",
+  "title_base": "[Hidden Video]",
+  "format": "error",
+  "comment_word": "I FOUND IT",
+  "hook": [
+   "You just stumbled into a hidden video.",
+   "I put this inside an old playlist with zero tags, just to test if the algorithm would ever pick it up.",
+   "And somehow... you’re watching it right now."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility_off",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/wbJFQeYUJvo"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:my-real-age-reveal-195247-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "My REAL Age Reveal",
+  "title_base": "My REAL Age Reveal",
+  "format": "reveal",
+  "comment_word": "MY GUESS",
+  "hook": [
+   "Most people get my age completely wrong...",
+   "Some think I'm way younger than I actually am.",
+   "Others think I'm twice as old."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-cake",
+    "tile-dark-cake",
+    "emoji-birthday_cake"
+   ]
+  },
+  "youtube": "https://youtu.be/12vESBOEDAE"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:this-video-has-1-view-195247-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 1 View",
+  "title_base": "This Video Has 1 View",
+  "format": "count",
+  "comment_word": "ONLY ONE",
+  "hook": [
+   "Right now, the view counter on this video says exactly one.",
+   "And almost nobody ever catches a video right at the start.",
+   "So if you’re watching this right now, you’re part of a tiny group."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-visibility",
+    "emoji-bar_chart"
+   ]
+  },
+  "youtube": "https://youtu.be/pShmH86cMSA"
  }
 ]
