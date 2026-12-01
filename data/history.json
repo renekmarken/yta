@@ -1,98 +1,6 @@
 [
  {
   "date": "2026-10-26",
-  "url": "whitescreen:this-video-has-0-likes-and-0-comments-223838-1",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Has 0 Likes And 0 Comments",
-  "title_base": "This Video Has 0 Likes And 0 Comments",
-  "format": "count",
-  "comment_word": "BROKE IT",
-  "hook": [
-   "Right now, this video has zero likes and zero comments.",
-   "It’s a completely clean slate.",
-   "Almost nobody ever catches a video when it’s totally empty."
-  ],
-  "theme": {
-   "thumbs": [
-    "ui",
-    "character",
-    "headline"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:don-t-pause-this-video-223838-2",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "Don't Pause This Video",
-  "title_base": "Don't Pause This Video",
-  "format": "dare",
-  "comment_word": "STAYED UNTIL THE END",
-  "hook": [
-   "Don't pause this video...",
-   "Seriously, just let it keep playing right until the very end.",
-   "I'm testing a brand new algorithm theory today..."
-  ],
-  "theme": {
-   "thumbs": [
-    "character",
-    "icon",
-    "white"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:private-video-223838-3",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "<Private Video>",
-  "title_base": "<Private Video>",
-  "format": "error",
-  "comment_word": "VAULT",
-  "hook": [
-   "This video has a countdown on it.",
-   "In 24 hours, I'm locking this entire video behind a private link.",
-   "Only the people who interact with it right now will ever know it existed."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "ui",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
-  "url": "whitescreen:no-access-223838-4",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[No Access]",
-  "title_base": "[No Access]",
-  "format": "error",
-  "comment_word": "NO ACCESS",
-  "hook": [
-   "This video currently has no access for almost everyone...",
-   "Only a tiny group of people can actually watch this right now.",
-   "And honestly, I'm not sure how long this page will stay open."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "ui",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-26",
   "url": "whitescreen:this-video-won-t-get-1-million-views-223838-5",
   "brand": "",
   "kind": "whitescreen",
@@ -10955,5 +10863,97 @@
    ]
   },
   "youtube": "https://youtu.be/Lis5W0FWEAo"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:this-video-has-0-likes-023555-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes",
+  "title_base": "This Video Has 0 Likes",
+  "format": "count",
+  "comment_word": "FIRST VIEWER",
+  "hook": [
+   "This video literally has zero likes and zero comments right now.",
+   "And I'm leaving it up to see how long it stays completely empty.",
+   "If you found this page while the numbers are at zero..."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-thumb_outline",
+    "tile-red-thumb_up",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/R6xKYXy4pQQ"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:this-video-will-be-deleted-tomorrow-023555-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Be Deleted Tomorrow",
+  "title_base": "This Video Will Be Deleted Tomorrow",
+  "format": "deadline",
+  "comment_word": "SURVIVOR",
+  "hook": [
+   "This video is scheduled to disappear completely by tomorrow...",
+   "So if you managed to find it on your feed right now, you're extremely lucky.",
+   "I'm not making it private or hiding it... I'm actually deleting it for good."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/hNMYFu7b998"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:private-video-023555-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "STAYED HIDDEN",
+  "hook": [
+   "You weren't meant to see this video today.",
+   "It was supposed to go straight to private the second it was uploaded.",
+   "But somehow, you found it early."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/5PfmpVwH4j0"
+ },
+ {
+  "date": "2026-12-01",
+  "url": "whitescreen:this-video-disappears-in-1-hour-023555-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Disappears In 1 Hour",
+  "title_base": "This Video Disappears In 1 Hour",
+  "format": "deadline",
+  "comment_word": "SAVE IT",
+  "hook": [
+   "I just set a timer for exactly sixty minutes.",
+   "The second that timer hits zero, this video disappears forever.",
+   "Unless you decide to stop it."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
+   ]
+  },
+  "youtube": "https://youtu.be/7Oy7TGfvCS8"
  }
 ]
