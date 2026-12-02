@@ -1,98 +1,6 @@
 [
  {
   "date": "2026-10-31",
-  "url": "whitescreen:i-will-heart-every-comment-142646-1",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "I Will Heart Every Comment",
-  "title_base": "I Will Heart Every Comment",
-  "format": "pin",
-  "comment_word": "HEART ME",
-  "hook": [
-   "I'm going to heart every single comment on this video...",
-   "but I'm only doing it for the next 24 hours.",
-   "Starting right now, I'm sitting here and reading everything you write."
-  ],
-  "theme": {
-   "thumbs": [
-    "ui",
-    "headline",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:this-video-will-be-deleted-tomorrow-142646-2",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Will Be Deleted Tomorrow",
-  "title_base": "This Video Will Be Deleted Tomorrow",
-  "format": "deadline",
-  "comment_word": "GOODBYE",
-  "hook": [
-   "This video is getting permanently deleted tomorrow.",
-   "So if you are watching this right now, you found it just in time.",
-   "I am not making it private or unlisted..."
-  ],
-  "theme": {
-   "thumbs": [
-    "headline",
-    "character",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:i-m-deleting-this-in-2-days-142646-3",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "I'm Deleting This in 2 Days...",
-  "title_base": "I'm Deleting This in 2 Days...",
-  "format": "deadline",
-  "comment_word": "2 DAYS",
-  "hook": [
-   "I'm actually deleting this video in just 2 days...",
-   "So if you're watching it right now, you found it just in time.",
-   "Before it disappears completely, I want to see who made it here."
-  ],
-  "theme": {
-   "thumbs": [
-    "headline",
-    "icon",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:locked-video-142646-4",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "[Locked Video]",
-  "title_base": "[Locked Video]",
-  "format": "error",
-  "comment_word": "UNLOCKED",
-  "hook": [
-   "This video is getting locked in 24 hours.",
-   "Once it's locked, nobody new can ever watch it or leave a comment.",
-   "So if you're watching this right now, you found it while the door was still open."
-  ],
-  "theme": {
-   "thumbs": [
-    "error",
-    "ui",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
   "url": "whitescreen:this-video-has-5-comments-142646-5",
   "brand": "",
   "kind": "whitescreen",
@@ -10955,5 +10863,97 @@
    ]
   },
   "youtube": "https://youtu.be/pShmH86cMSA"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "whitescreen:my-real-age-reveal-155029-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "My REAL Age Reveal",
+  "title_base": "My REAL Age Reveal",
+  "format": "reveal",
+  "comment_word": "MY GUESS",
+  "hook": [
+   "Most people get my age completely wrong...",
+   "Some think I'm way younger than I actually am.",
+   "Others think I'm twice as old."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-cake",
+    "tile-dark-cake",
+    "emoji-birthday_cake"
+   ]
+  },
+  "youtube": "https://youtu.be/GV61z6xkPcc"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-155029-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "SURVIVED",
+  "hook": [
+   "Right now, this video has a 24-hour countdown ticking down to zero.",
+   "When the timer hits tomorrow, this entire upload gets wiped from YouTube.",
+   "No private mode... no unlisted link... it's just completely gone."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/BZppWUm-2Dw"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "whitescreen:don-t-watch-this-video-twice-155029-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Don't Watch This Video Twice",
+  "title_base": "Don't Watch This Video Twice",
+  "format": "dare",
+  "comment_word": "FIRST PASS",
+  "hook": [
+   "This video has a very strict rule.",
+   "You're only allowed to watch it once.",
+   "If this video ever shows up on your feed again... you officially broke the rule."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-replay",
+    "tile-red-replay",
+    "tile-dark-replay"
+   ]
+  },
+  "youtube": "https://youtu.be/oV8C3UG7bqw"
+ },
+ {
+  "date": "2026-12-02",
+  "url": "whitescreen:this-video-has-0-comments-155029-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Comments",
+  "title_base": "This Video Has 0 Comments",
+  "format": "count",
+  "comment_word": "BREAK",
+  "hook": [
+   "This video has zero comments right now.",
+   "Not a single person has said a word.",
+   "Most people assume a video this quiet isn't worth their time..."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-chat_outline",
+    "tile-red-chat",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/qq-uwDuZeUU"
  }
 ]
