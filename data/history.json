@@ -1,122 +1,5 @@
 [
  {
-  "date": "2026-10-31",
-  "url": "whitescreen:this-video-has-5-comments-142646-5",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Has 5 Comments",
-  "title_base": "This Video Has 5 Comments",
-  "format": "count",
-  "comment_word": "FIVE COMMENTS",
-  "hook": [
-   "This video currently has exactly five comments.",
-   "And I want to see how long we can keep it frozen at that exact number.",
-   "If you're watching this right now and the comment count is still five..."
-  ],
-  "theme": {
-   "thumbs": [
-    "ui",
-    "white",
-    "character"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-142646-6",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "This Video Will Self Destruct In 24 Hours...",
-  "title_base": "This Video Will Self Destruct In 24 Hours...",
-  "format": "deadline",
-  "comment_word": "SURVIVED",
-  "hook": [
-   "Right now, this video has a 24-hour countdown ticking down to zero.",
-   "When the timer hits tomorrow, this entire upload gets wiped from YouTube.",
-   "No private mode... no unlisted link... it's just completely gone."
-  ],
-  "theme": {
-   "thumbs": [
-    "headline",
-    "icon",
-    "ui"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-10-31",
-  "url": "whitescreen:don-t-watch-this-video-twice-142646-7",
-  "brand": "",
-  "kind": "whitescreen",
-  "title": "Don't Watch This Video Twice",
-  "title_base": "Don't Watch This Video Twice",
-  "format": "dare",
-  "comment_word": "ONE TIME ONLY",
-  "hook": [
-   "You just clicked on this video...",
-   "but you're not supposed to stay for long.",
-   "This is a strict one-time-only rule."
-  ],
-  "theme": {
-   "thumbs": [
-    "character",
-    "white",
-    "icon"
-   ]
-  },
-  "youtube": null
- },
- {
-  "date": "2026-11-14",
-  "url": "https://www.nectar.ai",
-  "brand": "Nectar",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Nectar AI: Worth Using It? (Fine-Print Check)",
-  "youtube": "https://youtu.be/iXRUPD6cWOE",
-  "format": "fine_print",
-  "opener": "Ever wondered if an AI companion platform can actually handle wild roleplay and custom image generation without breaking",
-  "title_style": "worth",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    240,
-    72,
-    72
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "stack/charcoal/worth_using",
-    "banner/midnight/scam",
-    "yes_no/ocean/good"
-   ]
-  }
- },
- {
   "date": "2026-11-14",
   "url": "https://blog.google",
   "brand": "Gemini 4 Hydrogen",
@@ -10955,5 +10838,97 @@
    ]
   },
   "youtube": "https://youtu.be/qq-uwDuZeUU"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "whitescreen:deleted-content-173343-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "EVIDENCE",
+  "hook": [
+   "This entire video is scheduled to be wiped in twenty-four hours.",
+   "Once it is gone, there will not be any re-upload or backup anywhere.",
+   "You are looking at content that won't exist tomorrow."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/9gtoqijLpio"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "whitescreen:this-video-won-t-get-1-000-comments-173343-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1,000 Comments",
+  "title_base": "This Video Won't Get 1,000 Comments",
+  "format": "goal",
+  "comment_word": "ONE THOUSAND",
+  "hook": [
+   "Somebody told me this video won't get one thousand comments before tomorrow.",
+   "They said it's completely impossible for a small video like this.",
+   "I honestly think they're wrong."
+  ],
+  "theme": {
+   "thumbs": [
+    "crossed",
+    "tile-red-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/uoBHbXO-r6Y"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "whitescreen:secret-video-173343-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Secret Video]",
+  "title_base": "[Secret Video]",
+  "format": "error",
+  "comment_word": "TOP SECRET",
+  "hook": [
+   "If you're watching this right now...",
+   "you stumbled into a test upload that wasn't meant for the public feed.",
+   "This clip was routed through a hidden server link by mistake."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility_off",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/r7zt8qAnKyk"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "whitescreen:locked-video-173343-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Locked Video]",
+  "title_base": "[Locked Video]",
+  "format": "error",
+  "comment_word": "LOCKED",
+  "hook": [
+   "This video is getting locked in just 24 hours.",
+   "Once it's locked, nobody new can ever watch it or leave a comment.",
+   "So if you're watching this right now, you found it while the door was still open."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/0h1OcQV_2nA"
  }
 ]
