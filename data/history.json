@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://blog.google",
-  "brand": "Gemini 4 Hydrogen",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Gemini 4 Hydrogen: What's the Catch?",
-  "youtube": "https://youtu.be/UDxJFDsBghw",
-  "format": "fine_print",
-  "opener": "Can a new model really make coding and everyday tasks feel effortless? Alright, let's take a close look at Gemini 4 Hydr",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "score/charcoal/catch",
-    "split/emerald/worth",
-    "yes_no/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://marqly.com",
-  "brand": "Marqly",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Marqly: $49 First Year, But What's the Catch?",
-  "youtube": "https://youtu.be/5NKcT_wmEqw",
-  "format": "red_flags",
-  "opener": "Here is the catch: you've probably got hundreds of bookmarks you'll never look at again",
-  "title_style": "scam",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    255,
-    150,
-    30
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "left/magenta/scam",
-    "yes_no/charcoal/worth",
-    "laptop/ocean/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://offstage.cloud",
-  "brand": "offstage cloud",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Offstage Cloud: What to Actually Expect (EXPLAINED)",
-  "youtube": "https://youtu.be/FpMVDGcqTZY",
-  "format": "who_for",
-  "opener": "Here's the catch: you're wanting your AI coding agent to build iOS apps or run Swift tests, but renting a full Mac serve",
-  "title_style": "expect",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    192,
-    48,
-    216
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "number/royal/expect",
-    "left/ocean/scam",
-    "laptop/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://starlingbank.com",
-  "brand": "Starling Bank",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "Starling Bank: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/ylg9DHwa_-k",
-  "format": "five_questions",
-  "opener": "Ever wondered if you're actually getting the most out of your digital banking app without getting hit by hidden fees? Ok",
-  "title_style": "legit",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    212,
-    0
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "split/violet/legit",
-    "stack/crimson/scam",
-    "number/midnight/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://pomerado.ai",
   "brand": "Pomerado",
   "kind": "review",
@@ -10930,5 +10739,97 @@
    ]
   },
   "youtube": "https://youtu.be/0h1OcQV_2nA"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:secret-video-091711-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "SECRET VIDEO",
+  "title_base": "SECRET VIDEO",
+  "format": "goal",
+  "comment_word": "SECRET FOUND",
+  "hook": [
+   "This is a secret video that is not going to stay up for long.",
+   "So if you are watching this right now, you found it before anyone else.",
+   "I am testing a new feature to see who actually watches these hidden uploads."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility_off",
+    "tile-red-visibility_off",
+    "tile-dark-visibility_off"
+   ]
+  },
+  "youtube": "https://youtu.be/2yB1vxsMsrA"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:the-weirdest-comment-gets-pinned-091711-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "The WEIRDEST Comment Gets Pinned...",
+  "title_base": "The WEIRDEST Comment Gets Pinned...",
+  "format": "pin",
+  "comment_word": "THE WEIRDEST COMMENT",
+  "hook": [
+   "I'm going to pin the absolute weirdest comment on this entire video.",
+   "No normal sentences, no simple greetings... just pure randomness.",
+   "It could be a strange thought, a weird word, or something that makes zero sense."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/QSS9f476UyU"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-091711-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "ONE MILLION",
+  "hook": [
+   "There is zero chance this video gets one million views.",
+   "It is literally just a blank screen with my voice.",
+   "But I made a bet that this will never reach the goal before January."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/K9G4Tl2zhG8"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:this-video-will-be-deleted-tomorrow-091711-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Be Deleted Tomorrow",
+  "title_base": "This Video Will Be Deleted Tomorrow",
+  "format": "deadline",
+  "comment_word": "SURVIVOR",
+  "hook": [
+   "This video is scheduled to disappear completely by tomorrow...",
+   "So if you managed to find it on your feed right now, you're extremely lucky.",
+   "I'm not making it private or hiding it..."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/DZk-6kK8Rbw"
  }
 ]
