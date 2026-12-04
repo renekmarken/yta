@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://pomerado.ai",
-  "brand": "Pomerado",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Pomerado: Is It Actually Good?",
-  "youtube": "https://youtu.be/m9w7P_EN5Vg",
-  "format": "first_look",
-  "opener": "Here's the catch: it promises to turn any website into an API or MCP in minutes without needing an official API",
-  "title_style": "good",
-  "theme": {
-   "mode": "light",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "laptop/violet/good",
-    "banner/charcoal/worth",
-    "number/crimson/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://monefit.com",
-  "brand": "Monefit",
-  "kind": "review",
-  "story_url": null,
-  "category": "credit-cards",
-  "title": "Monefit: 10.52% APY Claims, But Where Are the Fees?",
-  "youtube": "https://youtu.be/0G3Bz9rsoBg",
-  "format": "five_questions",
-  "opener": "Okay, let's take a look at Monefit",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "side",
-   "frame": "minimal",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    70,
-    140
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "split/royal/fees",
-    "banner/ocean/worth",
-    "left/charcoal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://vanta.com",
-  "brand": "Vanta",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Is Vanta Actually Worth It? Hidden Pricing & AI Features",
-  "youtube": "https://youtu.be/pkFcsvpXTG0",
-  "format": "first_look",
-  "opener": "Okay, so Vanta promises to automate SOC 2, HIPAA, and over 35 other compliance frameworks using AI and continuous monito",
-  "title_style": "actually",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "spotlight",
-   "head_font": "interdisplay",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "number/royal/worth",
-    "stack/charcoal/scam",
-    "score/ocean/works"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://langchain.com",
-  "brand": "LangChain",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "LangChain: $0 Free Tier, But What's the Catch?",
-  "youtube": "https://youtu.be/e3K3s8Gf7ZI",
-  "format": "pros_cons",
-  "opener": "LangChain claims it's the open agent platform to own your intelligence, letting companies run, improve, and govern AI ag",
-  "title_style": "expect",
-  "theme": {
-   "mode": "light",
-   "layout": "stage",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "spotlight",
-   "head_font": "interdisplay",
-   "accent": [
-    22,
-    109,
-    219
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "banner/crimson/expect",
-    "yes_no/ocean/worth",
-    "split/emerald/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://aboard.com",
   "brand": "Aboard",
   "kind": "review",
@@ -10831,5 +10640,97 @@
    ]
   },
   "youtube": "https://youtu.be/DZk-6kK8Rbw"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:removed-video-180812-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Removed Video]",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "PROOF",
+  "hook": [
+   "If you’re seeing this video on your feed, it’s already scheduled to be removed.",
+   "Someone on my team accidentally uploaded this draft without my permission.",
+   "By tomorrow morning, it’s going to be completely wiped from the channel."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/EVjthnfXh-E"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:first-comment-gets-pinned-180812-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "First Comment Gets Pinned",
+  "title_base": "First Comment Gets Pinned",
+  "format": "pin",
+  "comment_word": "PIN ME",
+  "hook": [
+   "The pinned spot on this video is completely empty right now.",
+   "Usually, creators pin their own message or drop a link...",
+   "but today, I'm giving that top spot to one of you."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/CJyCdGJ_mfI"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:cursed-video-180812-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Cursed Video]",
+  "title_base": "[Cursed Video]",
+  "format": "error",
+  "comment_word": "IMMUNE",
+  "hook": [
+   "If this video popped up on your feed right now, do not close the app.",
+   "People are saying this exact clip has a strange glitch attached to it today.",
+   "Every single person who watches the whole thing without skipping gets pulled into the pattern."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/6CVt74sQj5I"
+ },
+ {
+  "date": "2026-12-04",
+  "url": "whitescreen:no-access-180812-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[No Access]",
+  "title_base": "[No Access]",
+  "format": "error",
+  "comment_word": "ACCESS GRANTED",
+  "hook": [
+   "If you’re seeing this screen right now, something went wrong.",
+   "This video was set to no access.",
+   "It was supposed to block everyone who tried to click on it."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-block",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/sDmrohoOyxA"
  }
 ]
