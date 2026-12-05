@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://aboard.com",
-  "brand": "Aboard",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Aboard Review: High-End AI Consulting, But What's the Catch?",
-  "youtube": "https://youtu.be/Mn8R4BEsc5Q",
-  "format": "red_flags",
-  "opener": "Here's the catch: they're promising to handle your whole AI transformation and custom software needs, but you won't find",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "yes_no/magenta/worth",
-    "left/charcoal/scam",
-    "split/emerald/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://worker.ai",
-  "brand": "Worker.ai",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Worker.ai Review: Free Business OS, But What's the Catch?",
-  "youtube": "https://youtu.be/U7YOJ5jv35E",
-  "format": "fine_print",
-  "opener": "Ever wondered if an artificial intelligence tool could actually take over your boring weekly team meetings and spreadshe",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    98,
-    80,
-    243
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "left/emerald/truth",
-    "banner/ocean/scam",
-    "split/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://skysoon.app",
-  "brand": "Skysoon",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Skysoon: One-Time Purchase Weather App, But Is It Good?",
-  "youtube": "https://youtu.be/rgtfVu1Tk5M",
-  "format": "red_flags",
-  "opener": "Ever wonder how long you've got before the sky opens up and ruins your afternoon? Alright, let's take a look at Skysoon,",
-  "title_style": "before",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    119,
-    104,
-    151
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "left/charcoal/before",
-    "split/magenta/scam",
-    "laptop/crimson/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://omnigraph.dev",
-  "brand": "Omnigraph",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Omnigraph: Worth Using It? Git-Style Graph DB for Agents",
-  "youtube": "https://youtu.be/tWO-friAb0Y",
-  "format": "red_flags",
-  "opener": "So, Omnigraph's this object-storage native graph database built just for AI agents with branching and a typed ontology, ",
-  "title_style": "worth",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "glass",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "yes_no/midnight/worth_using",
-    "score/royal/scam",
-    "stack/crimson/works"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://insight7.ai",
   "brand": "Insight7",
   "kind": "review",
@@ -10732,5 +10540,97 @@
    ]
   },
   "youtube": "https://youtu.be/sDmrohoOyxA"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:glitched-video-005406-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Glitched Video]",
+  "title_base": "[Glitched Video]",
+  "format": "error",
+  "comment_word": "ERROR 404",
+  "hook": [
+   "There's a glitch with this video that only shows up for a few seconds.",
+   "If you look closely at the progress bar, it isn't moving at all.",
+   "Because of a bug in the upload, YouTube thinks this video is already over."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/dHObXGH86OQ"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:my-real-age-reveal-005406-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "My REAL Age Reveal",
+  "title_base": "My REAL Age Reveal",
+  "format": "reveal",
+  "comment_word": "MY GUESS",
+  "hook": [
+   "Most people get my age completely wrong...",
+   "Some think I'm way younger than I actually am.",
+   "Others think I'm twice as old."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-cake",
+    "tile-dark-cake",
+    "emoji-birthday_cake"
+   ]
+  },
+  "youtube": "https://youtu.be/mJi46P4_PqQ"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:watch-this-before-it-s-gone-005406-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Watch This Before It's Gone...",
+  "title_base": "Watch This Before It's Gone...",
+  "format": "deadline",
+  "comment_word": "STAYED",
+  "hook": [
+   "This video is going to disappear in 24 hours.",
+   "So if you are watching this right now...",
+   "You found it just in time before it gets taken down for good."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
+   ]
+  },
+  "youtube": "https://youtu.be/BPj2T2TSaX4"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:face-reveal-005406-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal...",
+  "title_base": "Face Reveal...",
+  "format": "reveal",
+  "comment_word": "REVEAL IT",
+  "hook": [
+   "I promised myself I’d never do this.",
+   "But everybody keeps asking who’s really behind this screen.",
+   "So I’m making one final deal before January arrives."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/wh2w7YNGwEk"
  }
 ]
