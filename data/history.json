@@ -1,196 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://insight7.ai",
-  "brand": "Insight7",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Insight7 Voice AI Agents: Worth Using It?",
-  "youtube": "https://youtu.be/oK21pWR7I8k",
-  "format": "fine_print",
-  "opener": "Here's the catch: Insight7 promises an all-in-one AI call center for calls, emails, and chats, plus team coaching",
-  "title_style": "worth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "inter",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/worth_using",
-    "yes_no/charcoal/scam",
-    "banner/royal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://www.becu.org",
-  "brand": "BECU",
-  "kind": "review",
-  "story_url": null,
-  "category": "credit-cards",
-  "title": "BECU Credit Cards Review: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/c89zIKdPoe8",
-  "format": "fine_print",
-  "opener": "Here's the catch: BECU promises a fresh credit card lineup with zero annual fees, but you'll need to check the fine prin",
-  "title_style": "truth",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    200,
-    53,
-    53
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "stack/magenta/truth",
-    "left/emerald/worth",
-    "banner/midnight/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://photalabs.com",
-  "brand": "Phota Labs",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Phota Labs: Consistent AI Faces, But What's the Catch?",
-  "youtube": "https://youtu.be/YmkU_aELs94",
-  "format": "fine_print",
-  "opener": "Ever wondered why most AI photo generators totally scramble your face the second you change the background? Alright, let",
-  "title_style": "before",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "slideleft",
-    "slideright"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "slide_left",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "stack/ocean/before",
-    "split/violet/worth",
-    "banner/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://wizardnote.app",
-  "brand": "WizardNote",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "WizardNote: $0 Basic App, But What's the Catch?",
-  "youtube": "https://youtu.be/XfvXIhtpoxU",
-  "format": "who_for",
-  "opener": "Ever noticed how many voice notes you've got sitting around that you'll never actually listen to again? Well, WizardNote",
-  "title_style": "dont",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "inter",
-   "accent": [
-    48,
-    216,
-    192
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "laptop",
-   "thumb_accent": [
-    48,
-    216,
-    192
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "laptop/magenta/dont",
-    "banner/royal/scam",
-    "stack/ocean/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://www.cloudways.com",
   "brand": "Cloudways",
   "kind": "review",
@@ -10632,5 +10442,97 @@
    ]
   },
   "youtube": "https://youtu.be/wh2w7YNGwEk"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:private-video-085713-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "LOCKED IN",
+  "hook": [
+   "In exactly 24 hours, this video is being set to private.",
+   "That means you only have one day before it completely locks.",
+   "Most people won't even realize this video ever existed."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/A0C6J4LZLXU"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-085713-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "DISARM",
+  "hook": [
+   "I just activated a self-destruct sequence on this video.",
+   "In exactly twenty-four hours, this entire upload is getting permanently deleted.",
+   "Unless... we manage to disarm it together."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/Ex89-1fQjyA"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:i-m-deleting-this-in-2-days-085713-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "I'm Deleting This in 2 Days...",
+  "title_base": "I'm Deleting This in 2 Days...",
+  "format": "deadline",
+  "comment_word": "SAVE IT",
+  "hook": [
+   "In exactly two days, this video gets completely deleted from YouTube.",
+   "Unless something crazy happens...",
+   "I set a timer that ends on Monday."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/Vju5oSBt1AI"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:video-unavailable-085713-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "UNLOCKED",
+  "hook": [
+   "If you're seeing this screen, something definitely glitched.",
+   "Because technically... this video shouldn't even be loading on your feed.",
+   "Usually, an unavailable video means it was deleted or blocked forever."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/xf3evDKZHE4"
  }
 ]
