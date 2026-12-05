@@ -1,102 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://www.cloudways.com",
-  "brand": "Cloudways",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Cloudways Review: 80% Off, But What's the Catch?",
-  "youtube": "https://youtu.be/xJv7QZ6jwt4",
-  "format": "red_flags",
-  "opener": "Ever noticed how Cloudways advertises an eighty percent discount for two months across all products and add-ons right on",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "glass",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    108,
-    88,
-    146
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "score/ocean/truth",
-    "split/charcoal/worth",
-    "yes_no/royal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://foxpit.dev",
-  "brand": "Foxpit",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Foxpit Honest Review: $12/mo Multi-Agent Orchestrator Worth It?",
-  "youtube": "https://youtu.be/I0D_uKMrScc",
-  "format": "pros_cons",
-  "opener": "Okay, now",
-  "title_style": "honest",
-  "theme": {
-   "mode": "light",
-   "layout": "side",
-   "frame": "mac_light",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    216,
-    120,
-    96
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "banner/emerald/worth",
-    "score/charcoal/scam",
-    "left/royal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://ulys.ai",
   "brand": "Ulys",
   "kind": "review",
@@ -10534,5 +10438,51 @@
    ]
   },
   "youtube": "https://youtu.be/xf3evDKZHE4"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:removed-video-175432-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Removed Video]",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "CAUGHT IT",
+  "hook": [
+   "I promised I'd remove this video the second this weekend ends.",
+   "Right now, you're watching something that won't exist by Monday morning.",
+   "Most people will scroll past and never even know this was posted."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/a_gE2HW6FXw"
+ },
+ {
+  "date": "2026-12-05",
+  "url": "whitescreen:deleted-video-175432-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Video]",
+  "title_base": "[Deleted Video]",
+  "format": "error",
+  "comment_word": "SAVED IN TIME",
+  "hook": [
+   "This video deletes itself the moment tomorrow ends.",
+   "I'm deleting it permanently from the channel on Sunday night.",
+   "Most people scrolling right now will never see this on their feed."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/xiZwuKPhAwQ"
  }
 ]
