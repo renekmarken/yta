@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://three.dev",
-  "brand": "three.dev",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "three.dev Honest Review: $0 Free Tier, But What's the Catch?",
-  "youtube": "https://youtu.be/PMau3z21TJ4",
-  "format": "pros_cons",
-  "opener": "The site claims it can find the failures hiding in your agent's live traffic and fix the ones that matter first",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    240,
-    120,
-    0
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "banner/emerald/worth",
-    "left/midnight/scam",
-    "split/royal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://altruist.com",
-  "brand": "Altruist",
-  "kind": "review",
-  "story_url": null,
-  "category": "investing",
-  "title": "Altruist: $0 Commissions, But What's the Catch?",
-  "youtube": "https://youtu.be/1nNVjOQmCx8",
-  "format": "first_look",
-  "opener": "Okay, let's look at Altruist, an AI-forward wealth platform built specifically for independent financial advisors",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    0,
-    170,
-    255
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    0,
-    170,
-    255
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "number/emerald/catch",
-    "banner/crimson/scam",
-    "left/royal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://mdcalc.com",
-  "brand": "MDCalc",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "MDCalc Honest Review: Pros, Cons & Verdict",
-  "youtube": "https://youtu.be/_czeBlg68vQ",
-  "format": "pros_cons",
-  "opener": "Here's the catch: MDCalc promises a massive library of medical calculators, but you'll need to check how it fits your da",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    168,
-    144
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "left/violet/worth",
-    "stack/magenta/scam",
-    "laptop/charcoal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://startapropfirm.com",
-  "brand": "Start A Prop Firm",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Start A Prop Firm: Legit Launchpad or Overhyped Setup?",
-  "youtube": "https://youtu.be/H-vf01xzrNA",
-  "format": "first_look",
-  "opener": "Ever dreamed of launching your own trading business without spending months getting lost in the technical weeds? Alright",
-  "title_style": "legit",
-  "theme": {
-   "mode": "light",
-   "layout": "side",
-   "frame": "minimal",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    44,
-    104,
-    222
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "left/crimson/legit",
-    "stack/violet/scam",
-    "split/ocean/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://x.ai",
   "brand": "Grok Bot 1.0",
   "kind": "review",
@@ -10385,5 +10194,97 @@
    ]
   },
   "youtube": "https://youtu.be/wad0P9kwsO0"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-162810-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "PROVE IT",
+  "hook": [
+   "I told a friend that this video won't get 1 million views.",
+   "They said there's no way a plain white screen ever reaches that many people.",
+   "So we made a deal."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/tqwO5Z9Pqfs"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:glitched-video-162810-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Glitched Video]",
+  "title_base": "[Glitched Video]",
+  "format": "error",
+  "comment_word": "SYSTEM BUG",
+  "hook": [
+   "If you're seeing this on your feed, your app might actually have a glitch.",
+   "When I uploaded this video earlier today, YouTube showed an upload error.",
+   "It said the file failed to process... but somehow, you're watching it right now."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/rUMnYRwb2uQ"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:only-67-people-can-comment-162810-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only 50 People Can Comment",
+  "title_base": "Only 67 People Can Comment",
+  "format": "goal",
+  "comment_word": "CLAIMED",
+  "hook": [
+   "There are only fifty spots open in this comment section.",
+   "Once fifty people leave a comment, I'm locking this entire video forever.",
+   "That means if you're watching this right now, you might still have a chance."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/2A3zcdKjiOU"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:unlisted-video-162810-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Unlisted Video]",
+  "title_base": "[Unlisted Video]",
+  "format": "error",
+  "comment_word": "FOUND IT",
+  "hook": [
+   "I set this video to unlisted on purpose.",
+   "I didn't send the link to anyone, and it shouldn't be anywhere on YouTube.",
+   "Tomorrow morning, I’m switching this video to public for everyone else."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-link",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/lKyN_-qbMXM"
  }
 ]
