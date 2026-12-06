@@ -1,100 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://x.ai",
-  "brand": "Grok Bot 1.0",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Grok Bot 1.0: Fast API, But What's the Catch?",
-  "youtube": "https://youtu.be/gzrFrz5USLE",
-  "format": "pros_cons",
-  "opener": "Frontier AI models for everything you see is the big promise plastered right across the x",
-  "title_style": "actually",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "banner/crimson/worth",
-    "yes_no/midnight/scam",
-    "laptop/magenta/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://bay.ai",
-  "brand": "Bay AI",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "Bay AI: $595,000 Domain, But What's the Catch?",
-  "youtube": "https://youtu.be/VFtRHZY1jAE",
-  "format": "pros_cons",
-  "opener": "Ever wondered what you actually get when a cybersecurity site doesn't offer any privacy tools at all? Alright, let's tak",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "number/crimson/catch",
-    "left/violet/scam",
-    "stack/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://fractile.ai",
   "brand": "Fractile",
   "kind": "review",
@@ -10286,5 +10192,51 @@
    ]
   },
   "youtube": "https://youtu.be/lKyN_-qbMXM"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:deleted-content-225452-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "ARCHIVED",
+  "hook": [
+   "This video is already sitting in my trash bin right now.",
+   "In forty-eight hours, I'm clicking delete forever.",
+   "Once that happens, this becomes deleted content for good."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/_3nMg0sw3R0"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "whitescreen:first-comment-gets-pinned-225452-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "First Comment Gets Pinned",
+  "title_base": "First Comment Gets Pinned",
+  "format": "pin",
+  "comment_word": "FIRST",
+  "hook": [
+   "Someone is about to get pinned at the very top of this video forever.",
+   "Usually, I keep that spot for myself, but today I'm giving it away.",
+   "Look down at the comments right now and see if anyone is pinned yet."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/zs22u2Gliuc"
  }
 ]
