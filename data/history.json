@@ -1,53 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "url": "https://siggy.ai",
-  "brand": "Siggy",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Siggy: AI Signal Booster, But What's the Catch?",
-  "youtube": "https://youtu.be/ghWk3gn6Ofw",
-  "format": "who_for",
-  "opener": "If you're tired of dropped calls and dead zones in your house, you should probably keep watching",
-  "title_style": "expect",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    170,
-    255
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "laptop",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "laptop/ocean/expect",
-    "stack/magenta/scam",
-    "banner/royal/worth"
-   ]
-  }
- },
- {
   "date": "2026-11-15",
   "url": "https://www.dover.com",
   "brand": "Dover Startup Jobs",
@@ -10140,5 +10092,28 @@
    ]
   },
   "youtube": "https://youtu.be/v7Hg1_Sen-8"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "whitescreen:this-video-disappears-in-1-hour-154257-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Disappears In 1 Hour",
+  "title_base": "This Video Disappears In 1 Hour",
+  "format": "deadline",
+  "comment_word": "SAVE IT",
+  "hook": [
+   "I just set a timer for exactly sixty minutes.",
+   "The second that timer hits zero, this video disappears forever.",
+   "Unless you decide to stop it right now."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
+   ]
+  },
+  "youtube": "https://youtu.be/p3V5jk-XSzE"
  }
 ]
