@@ -1,196 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "url": "https://fractile.ai",
-  "brand": "Fractile",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Fractile: Chip-First AI Hardware, But What's the Catch?",
-  "youtube": "https://youtu.be/pmJmM0MjNLs",
-  "format": "five_questions",
-  "opener": "Have you ever wondered what happens when a company decides to build custom hardware just to make artificial intelligence",
-  "title_style": "actually",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    140,
-    230,
-    60
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "left/charcoal/worth",
-    "banner/midnight/scam",
-    "split/ocean/works"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://mang.sh",
-  "brand": "mang.sh",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "mang.sh: Can AI Safely Run Your Terminal?",
-  "youtube": "https://youtu.be/rMgAeLv_kR4",
-  "format": "red_flags",
-  "opener": "So mang",
-  "title_style": "fees",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    192,
-    48
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "laptop",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "laptop/emerald/fees",
-    "score/ocean/worth",
-    "banner/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://pitchbook.com",
-  "brand": "PitchBook",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "PitchBook: $0 Fees? Wait, What's the Catch?",
-  "youtube": "https://youtu.be/4yOs70a6vi8",
-  "format": "first_look",
-  "opener": "If you're an institutional investor, private equity analyst, or corporate strategist trying to track venture capital and",
-  "title_style": "dont",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "score/ocean/dont",
-    "laptop/royal/scam",
-    "left/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://hitpayapp.com",
-  "brand": "HitPay",
-  "kind": "review",
-  "story_url": null,
-  "category": "marketing",
-  "title": "HitPay Review: $0 Monthly Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/NNrZSLl-GoU",
-  "format": "first_look",
-  "opener": "Ever wondered how smaller shops take fifty different digital wallets without losing half their profits to software subs?",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "stack/violet/truth",
-    "left/magenta/scam",
-    "laptop/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
   "url": "https://siggy.ai",
   "brand": "Siggy",
   "kind": "review",
@@ -10238,5 +10048,97 @@
    ]
   },
   "youtube": "https://youtu.be/zs22u2Gliuc"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "whitescreen:locked-video-041042-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Locked Video]",
+  "title_base": "[Locked Video]",
+  "format": "error",
+  "comment_word": "KEY",
+  "hook": [
+   "At midnight tomorrow, I’m permanently locking the comment section on this video.",
+   "Once that lock turns, nobody else can ever type a single word down here again.",
+   "So if you’re watching this right now, you found it while the doors were still open."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/qVrPCjmtn94"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "whitescreen:removed-video-041042-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Removed Video",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "CAUGHT IT",
+  "hook": [
+   "I promised I'd remove this video the second this weekend ends.",
+   "Right now, you're watching something that won't exist by Monday morning.",
+   "Most people will scroll past and never even know this was posted."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/mWnvhwLgi4Q"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "whitescreen:video-unavailable-041042-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "UNLOCKED",
+  "hook": [
+   "If you're seeing this screen, something definitely glitched.",
+   "Because technically... this video shouldn't even be loading on your feed.",
+   "Usually, an unavailable video means it was deleted or blocked forever."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/fn9q5vOKzSA"
+ },
+ {
+  "date": "2026-12-07",
+  "url": "whitescreen:no-access-041042-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[No Access]",
+  "title_base": "[No Access]",
+  "format": "error",
+  "comment_word": "ACCESS GRANTED",
+  "hook": [
+   "This video was locked behind a strict error screen...",
+   "and it was supposed to block every single person trying to watch it.",
+   "Yet somehow... you managed to slip right past the system."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-block",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/v7Hg1_Sen-8"
  }
 ]
