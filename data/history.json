@@ -1,197 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "url": "https://www.dover.com",
-  "brand": "Dover Startup Jobs",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "Dover Startup Jobs: Worth Using It?",
-  "youtube": "https://youtu.be/PddEK6Gg1lw",
-  "format": "red_flags",
-  "opener": "Dover claims it's your startup's all-in-one hiring solution with an AI-powered ATS and public recruiting costs",
-  "title_style": "worth",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    212,
-    0
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "yes_no/royal/worth_using",
-    "left/crimson/scam",
-    "stack/magenta/truth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://www.watched.earth",
-  "brand": "Watched",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Watched: Is It Actually Good? Free Satellite Viewer Checked",
-  "youtube": "https://youtu.be/7R-Nk83dpYA",
-  "format": "fine_print",
-  "opener": "Ever wondered if something watched you this week? Well, according to the homepage of Watched dot earth, sixteen thousand",
-  "title_style": "good",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    240,
-    96,
-    24
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "score",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "score/violet/good",
-    "yes_no/ocean/worth",
-    "left/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://valin.ai",
-  "brand": "Valin",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Valin: On-Device AI, But What's the Catch?",
-  "youtube": "https://youtu.be/8m2LBeAty88",
-  "format": "fine_print",
-  "opener": "If you're looking for a cloud app that runs on your laptop or web browser, you can stop watching right now",
-  "title_style": "dont",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "floating",
-   "caption": "underline",
-   "bg": "aurora",
-   "head_font": "interdisplay",
-   "accent": [
-    148,
-    79,
-    34
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "left/violet/dont",
-    "score/magenta/worth",
-    "stack/emerald/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://criminalip.io",
-  "brand": "Criminal IP TI Feed",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "Criminal IP TI Feed: $0 Pricing Listed, But What's the Catch?",
-  "youtube": "https://youtu.be/tSMWXU4LEoU",
-  "format": "red_flags",
-  "opener": "Here's the catch: Criminal IP TI Feed promises deep cyber threat intelligence, but you'll need to dig past the marketing",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    0,
-    214,
-    170
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "yes_no/royal/fees",
-    "left/emerald/scam",
-    "score/ocean/worth"
-   ]
-  }
- },
- {
   "date": "2026-11-14",
   "url": "https://shot.video",
   "brand": "Shot.video",
@@ -10115,5 +9923,97 @@
    ]
   },
   "youtube": "https://youtu.be/p3V5jk-XSzE"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "whitescreen:unlisted-video-044015-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Unlisted Video]",
+  "title_base": "[Unlisted Video]",
+  "format": "error",
+  "comment_word": "SECRET LINK",
+  "hook": [
+   "You're not supposed to have this link.",
+   "This video was uploaded as unlisted, and YouTube shouldn't be recommending it to anyone.",
+   "I hid the link in an old video description just to see if anyone would ever notice."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-link",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/sOiunggs7jI"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "whitescreen:cursed-video-044015-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Cursed Video]",
+  "title_base": "[Cursed Video]",
+  "format": "error",
+  "comment_word": "IMMUNE",
+  "hook": [
+   "If you just had a weird feeling while scrolling past this video...",
+   "you're already part of the test.",
+   "People are saying this exact file carries a strange glitch that makes it spread faster today."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/z78Eyo0b1XM"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "whitescreen:the-weirdest-comment-gets-pinned-044015-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "The WEIRDEST Comment Gets Pinned...",
+  "title_base": "The WEIRDEST Comment Gets Pinned...",
+  "format": "pin",
+  "comment_word": "THE WEIRDEST COMMENT",
+  "hook": [
+   "I'm going to pin the absolute weirdest comment on this entire video...",
+   "No normal sentences, no simple greetings... just pure randomness.",
+   "It could be a strange thought, a weird word, or something that makes zero sense."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/NyiXP7aVVOI"
+ },
+ {
+  "date": "2026-12-08",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-044015-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "DISARM",
+  "hook": [
+   "I just set a timer on this entire video.",
+   "In exactly twenty-four hours, it's going to self-destruct and disappear forever.",
+   "Unless we can actually stop the countdown together."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/GBwj7uAVPUw"
  }
 ]
