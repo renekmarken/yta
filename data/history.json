@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://ember.cloudflare.dev",
-  "brand": "Cloudflare",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Cloudflare Developer Docs: What's the Catch?",
-  "youtube": "https://youtu.be/OrHf1Pd90x8",
-  "format": "pros_cons",
-  "opener": "Ever wondered if you're overpaying for messy cloud infrastructure that feels way too complicated? Alright, let's take a ",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "underline",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    240,
-    96,
-    48
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    240,
-    96,
-    48
-   ],
-   "cap_anim": "slide_left",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "left/ocean/catch",
-    "score/crimson/scam",
-    "split/emerald/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://moreframe.app",
-  "brand": "MoreFrame",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Is MoreFrame Actually Worth It? Screen Recorder Honest Review",
-  "youtube": "https://youtu.be/_Eb0YxUZcv8",
-  "format": "pros_cons",
-  "opener": "Looking for a quick browser tool that runs anywhere without installing local software? You can totally stop watching rig",
-  "title_style": "actually",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    140,
-    95,
-    170
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "left/crimson/worth",
-    "laptop/midnight/scam",
-    "number/magenta/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://paxper.com",
-  "brand": "Paxper",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Is Paxper Actually Worth It? Visual Cloud IaC Reviewed",
-  "youtube": "https://youtu.be/NIeZhnB6VIk",
-  "format": "five_questions",
-  "opener": "Ever tried to figure out a messy cloud setup and just wanted to draw it instead? Well, Paxper's a visual infrastructure ",
-  "title_style": "actually",
-  "theme": {
-   "mode": "light",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "slideleft",
-    "slideright"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "stack/crimson/worth",
-    "number/ocean/scam",
-    "yes_no/royal/catch"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://emayler.com",
-  "brand": "Emayler",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Emayler Review: No Per-User Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/Ts9IbOD2OX0",
-  "format": "five_questions",
-  "opener": "Ever get tired of email providers charging you extra for every single teammate you add? Okay, let's look at Emayler, a c",
-  "title_style": "actually",
-  "theme": {
-   "mode": "light",
-   "layout": "stage",
-   "frame": "floating",
-   "caption": "underline",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_left",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "banner/royal/worth",
-    "yes_no/crimson/scam",
-    "split/ocean/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://inread.app",
   "brand": "inread",
   "kind": "review",
@@ -9867,5 +9675,97 @@
    ]
   },
   "youtube": "https://youtu.be/rpaJqLLN368"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:let-s-balance-the-likes-comments-134347-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Let's Balance The Likes & Comments",
+  "title_base": "Let's Balance The Likes & Comments",
+  "format": "goal",
+  "comment_word": "EQUAL",
+  "hook": [
+   "Most videos on YouTube get ten times more likes than comments.",
+   "It's basically an unwritten rule on here... and I hate it.",
+   "So for the next twenty-four hours, we're doing the impossible."
+  ],
+  "theme": {
+   "thumbs": [
+    "counters",
+    "counters",
+    "tile-red-thumb_up"
+   ]
+  },
+  "youtube": "https://youtu.be/4Sefgr0mrHk"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:can-this-video-get-10-million-views-134347-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Can This Video Get 10 Million Views?",
+  "title_base": "Can This Video Get 10 Million Views?",
+  "format": "goal",
+  "comment_word": "TEN MILLION",
+  "hook": [
+   "I want to see if this video can actually reach ten million views.",
+   "It's a pretty crazy goal for a channel this size...",
+   "but I think it might actually be possible if enough people share it."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-visibility",
+    "emoji-bar_chart"
+   ]
+  },
+  "youtube": "https://youtu.be/8ZqEPQi1QsA"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:i-m-deleting-this-in-2-days-134347-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "I'm Deleting This in 2 Days...",
+  "title_base": "I'm Deleting This in 2 Days...",
+  "format": "deadline",
+  "comment_word": "KEEP IT",
+  "hook": [
+   "In 48 hours, I'm permanently deleting this video.",
+   "Not unlisting it, not setting it to private... it'll be gone forever.",
+   "But before Friday arrives, I want to see if we can set a channel record."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/6jXGaLqDsM0"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:this-video-has-5-comments-134347-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 5 Comments",
+  "title_base": "This Video Has 5 Comments",
+  "format": "count",
+  "comment_word": "NUMBER FIVE",
+  "hook": [
+   "This video has 5 comments right now.",
+   "But that's not going to last very long.",
+   "I'm running an experiment to see which 5 comments will survive."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/30FbB_0NBiQ"
  }
 ]
