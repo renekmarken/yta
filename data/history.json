@@ -1,196 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "url": "https://klang.ai",
-  "brand": "Klang",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Klang Review: European AI Transcription, But Is It Worth It?",
-  "youtube": "https://youtu.be/MoCftb_WiNs",
-  "format": "who_for",
-  "opener": "Ever noticed how Klang's homepage greets you with European AI for conversations that matter? Alright, let's take a look ",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "split",
-   "thumb_accent": [
-    0,
-    214,
-    170
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "split/violet/truth",
-    "laptop/midnight/scam",
-    "stack/magenta/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-14",
-  "url": "https://aircad.com",
-  "brand": "Aircad",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Aircad: $19 Pro Plan, But Is It Worth Using?",
-  "youtube": "https://youtu.be/tNm01V1sZq8",
-  "format": "red_flags",
-  "opener": "Ever wondered if browser-based CAD could actually handle heavy design work without melting your laptop? Alright, today w",
-  "title_style": "worth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "laptop/emerald/worth_using",
-    "split/midnight/scam",
-    "banner/crimson/good"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://antelog.com",
-  "brand": "Antelog",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Antelog: ID Checks for Reviews, But What's the Catch?",
-  "youtube": "https://youtu.be/vYV9RqXKM-o",
-  "format": "fine_print",
-  "opener": "If you are hunting for a quick AI tool or a flashy app with endless video clips, you can stop watching right now",
-  "title_style": "catch",
-  "theme": {
-   "mode": "light",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "underline",
-   "bg": "spotlight",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    70,
-    140
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "stack/crimson/catch",
-    "laptop/violet/worth",
-    "yes_no/midnight/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://talyn.ai",
-  "brand": "Talyn",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Talyn: AI Interviews, But What's the Catch?",
-  "youtube": "https://youtu.be/ZWJ2_FTPboM",
-  "format": "pros_cons",
-  "opener": "If you're a recruiter drowning in screening calls, you can keep watching",
-  "title_style": "scam",
-  "theme": {
-   "mode": "light",
-   "layout": "stage",
-   "frame": "floating",
-   "caption": "pill",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    84,
-    116,
-    164
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "banner/ocean/scam",
-    "yes_no/charcoal/worth",
-    "stack/violet/works"
-   ]
-  }
- },
- {
   "date": "2026-11-15",
   "url": "https://ember.cloudflare.dev",
   "brand": "Cloudflare",
@@ -9966,5 +9775,97 @@
    ]
   },
   "youtube": "https://youtu.be/JJ7N6ZAzdeg"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:locked-video-014803-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Locked Video]",
+  "title_base": "[Locked Video]",
+  "format": "error",
+  "comment_word": "VAULT",
+  "hook": [
+   "This comment section is getting permanently locked in 24 hours.",
+   "Right now, anyone can type down here... but by tomorrow, I'm shutting it down completely.",
+   "Once that lock turns, nobody can ever add another word to this video."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/KnLr6Ao4jMs"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:this-video-will-be-deleted-tomorrow-014803-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Be Deleted Tomorrow",
+  "title_base": "This Video Will Be Deleted Tomorrow",
+  "format": "deadline",
+  "comment_word": "WITNESS",
+  "hook": [
+   "In exactly 24 hours, this video is getting deleted.",
+   "When tomorrow arrives, this link won't work anymore.",
+   "You won't find it in your watch history, and you can't save it."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/7xPGS8Awl9c"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-014803-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "ONE MILLION",
+  "hook": [
+   "Everyone says getting 1 million views takes crazy editing and endless work.",
+   "I think they’re completely wrong.",
+   "I want to see if a plain white screen can actually reach 1 million people."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/1pM26hkfxj8"
+ },
+ {
+  "date": "2026-12-09",
+  "url": "whitescreen:private-video-014803-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "ARCHIVE",
+  "hook": [
+   "This video is getting locked away this Friday.",
+   "Once it goes private, nobody on YouTube will ever be able to search for it again.",
+   "It’ll just disappear into my channel’s private archive."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/rpaJqLLN368"
  }
 ]
