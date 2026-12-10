@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://anyonehiring.today",
-  "brand": "AnyoneHiring.today",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "AnyoneHiring.today: Good Job Board or Total Waste?",
-  "youtube": "https://youtu.be/HbMIwRRsc54",
-  "format": "red_flags",
-  "opener": "Anyone hiring? Asking for me, actually, because the cat has bills too",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    216,
-    48,
-    48
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "left/violet/fees",
-    "laptop/charcoal/worth",
-    "split/midnight/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://frevana.com",
-  "brand": "Frevana",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Frevana: $1 Activation, But What's the Catch?",
-  "youtube": "https://youtu.be/qOkPJApLKN0",
-  "format": "who_for",
-  "opener": "Frevana claims it delivers winning ads, on command, using no-code agent apps that take on real work for your business",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    150,
-    30
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "yes_no/emerald/fees",
-    "split/midnight/scam",
-    "score/crimson/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://expo.dev",
-  "brand": "Expo",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Expo Hosting: $19/mo Starter, But What's the Catch?",
-  "youtube": "https://youtu.be/E4f_DSIsZDc",
-  "format": "red_flags",
-  "opener": "Here's the thing: Expo promises agentic mobile infrastructure to build and test iOS, Android, and web apps from one code",
-  "title_style": "dont",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "left/emerald/dont",
-    "yes_no/ocean/scam",
-    "banner/royal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://4frontcu.com",
-  "brand": "4Front Credit Union",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "4Front Credit Union: 4.08% APY, But What's the Catch?",
-  "youtube": "https://youtu.be/Ms0eEGkpTXU",
-  "format": "fine_print",
-  "opener": "Ever wondered if local credit unions actually beat big banks for everyday banking? Today we're looking at 4Front Credit ",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_dark",
-   "caption": "underline",
-   "bg": "mesh",
-   "head_font": "interdisplay",
-   "accent": [
-    45,
-    110,
-    154
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "yes_no/crimson/fees",
-    "score/emerald/worth",
-    "laptop/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://hoverine.com",
   "brand": "Hoverine",
   "kind": "review",
@@ -9667,5 +9475,97 @@
    ]
   },
   "youtube": "https://youtu.be/1WEl5GfQDTs"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:unlisted-video-202015-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Unlisted Video]",
+  "title_base": "[Unlisted Video]",
+  "format": "error",
+  "comment_word": "GLITCH",
+  "hook": [
+   "How did you even find this video?",
+   "It's currently unlisted, so YouTube shouldn't be showing it on your feed at all.",
+   "I put this here as a test to see if anyone could track it down."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-link",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/cmDUY-8-vz0"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:private-video-202015-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "LOCKED",
+  "hook": [
+   "In exactly 48 hours, this video is going completely private.",
+   "That means your home feed will never show it again.",
+   "Once I flip the switch, it’s gone from search, recommendations, and public view."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/UMMWrLgFphM"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:this-video-has-0-comments-202015-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Comments",
+  "title_base": "This Video Has 0 Comments",
+  "format": "count",
+  "comment_word": "FIRST",
+  "hook": [
+   "Right now, this comment section is completely empty.",
+   "There's literally nobody down there, not even a single message.",
+   "Most creators want thousands of replies right away, but I'm testing something else."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-chat_outline",
+    "tile-red-chat",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/AL04PXZKFgY"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:don-t-be-the-1st-person-to-comment-202015-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Don't Be The 1st Person To Comment",
+  "title_base": "Don't Be The 1st Person To Comment",
+  "format": "dare",
+  "comment_word": "SECOND PLACE",
+  "hook": [
+   "Whatever you do... don’t be the first person to comment on this video.",
+   "I’m setting up a weird rule for this one.",
+   "If you open the comments and see zero... you lose if you type anything."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "tile-red-chat"
+   ]
+  },
+  "youtube": "https://youtu.be/mw1rfoGJ9IM"
  }
 ]
