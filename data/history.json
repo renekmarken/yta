@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://inread.app",
-  "brand": "inread",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Inread: $0 Free Plan, But What's the Catch?",
-  "youtube": "https://youtu.be/IRr2JsJumZg",
-  "format": "five_questions",
-  "opener": "If you're tired of newsletters turning your personal email into a total disaster zone, you can keep watching",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "squeezeh",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "score/ocean/catch",
-    "left/crimson/scam",
-    "stack/royal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://rakazo.com",
-  "brand": "Rakazo",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Rakazo: Open Source AI or Just Hype?",
-  "youtube": "https://youtu.be/88f9MHOukqo",
-  "format": "pros_cons",
-  "opener": "If you are looking for an open source AI teammate to run routines and handle your inbox, you can stop watching right now",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    240,
-    96,
-    0
-   ],
-   "transitions": [
-    "slideleft",
-    "slideright"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    240,
-    96,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "stack/ocean/catch",
-    "banner/emerald/scam",
-    "left/midnight/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://twobucket.com",
-  "brand": "Tow Marketing",
-  "kind": "review",
-  "story_url": null,
-  "category": "marketing",
-  "title": "Tow Marketing Review: Is This Framework Worth Your Time?",
-  "youtube": "https://youtu.be/oWzIvjCEGtQ",
-  "format": "pros_cons",
-  "opener": "Here's the catch: Tow Marketing promises to help towing companies get more customers, but you'll need to rely heavily on",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    0,
-    168,
-    72
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/worth",
-    "laptop/royal/scam",
-    "left/ocean/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://lemfi.com",
-  "brand": "LemFi",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "LemFi: $0 Fees, But Is It Actually Good?",
-  "youtube": "https://youtu.be/vNjUM29YK4c",
-  "format": "red_flags",
-  "opener": "Ever tried sending cash back home and felt like half your paycheck just vanished into thin air? Alright, let's take a cl",
-  "title_style": "good",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "yes_no/emerald/good",
-    "number/crimson/worth",
-    "score/violet/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://anyonehiring.today",
   "brand": "AnyoneHiring.today",
   "kind": "review",
@@ -9767,5 +9575,97 @@
    ]
   },
   "youtube": "https://youtu.be/30FbB_0NBiQ"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:this-video-has-0-likes-044222-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes",
+  "title_base": "This Video Has 0 Likes",
+  "format": "count",
+  "comment_word": "BROKE THE ZERO",
+  "hook": [
+   "Right now, this video has exactly 0 likes.",
+   "Most creators beg you for likes right away, but I wanted to try something weird.",
+   "I wanted to see how long this video could survive completely untouched."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-thumb_outline",
+    "tile-red-thumb_up",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/Bg4pE3xYYag"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:this-video-has-0-likes-and-0-comments-044222-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes And 0 Comments",
+  "title_base": "This Video Has 0 Likes And 0 Comments",
+  "format": "count",
+  "comment_word": "UNTOUCHED",
+  "hook": [
+   "Look at the numbers below this video right now.",
+   "If it still says zero likes and zero comments, you caught this before anyone else.",
+   "Most people never get to see a video before the algorithm finds it."
+  ],
+  "theme": {
+   "thumbs": [
+    "counters",
+    "pill-thumb_outline",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/FLDIyraLmCA"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:deleted-content-044222-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "PURGED",
+  "hook": [
+   "This video is scheduled to become deleted content.",
+   "In twenty-four hours, I'm wiping it completely from this channel.",
+   "Once that happens, the link breaks and nobody can watch it again."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/mXQMuwAHzaU"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "whitescreen:glitched-video-044222-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Glitched Video]",
+  "title_base": "[Glitched Video]",
+  "format": "error",
+  "comment_word": "GLITCH CODE",
+  "hook": [
+   "This video isn't supposed to show up on anyone's feed right now.",
+   "I scheduled it to publish in January... but an error pushed it live today.",
+   "Since you're seeing this weeks before you were supposed to, let's test if the system notices."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/1WEl5GfQDTs"
  }
 ]
