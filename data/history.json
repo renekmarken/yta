@@ -1,149 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://hoverine.com",
-  "brand": "Hoverine",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Hoverine Review: $9.99 Animations, But What's the Catch?",
-  "youtube": "https://youtu.be/H1Kl33YSWfE",
-  "format": "first_look",
-  "opener": "If you're a designer or developer tired of boring static interfaces, you'll wanna keep watching",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    240,
-    72,
-    24
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "number/charcoal/truth",
-    "stack/royal/worth",
-    "yes_no/crimson/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://restorationscope.com",
-  "brand": "Restoration Scope",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Restoration Scope: Custom Quotes, But What's the Catch?",
-  "youtube": "https://youtu.be/9seWisA1yGU",
-  "format": "who_for",
-  "opener": "Here's the thing: managing a large carbon or reforestation project across messy spreadsheets is a total headache",
-  "title_style": "dont",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "tag",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    72,
-    144,
-    96
-   ],
-   "transitions": [
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "left/charcoal/dont",
-    "banner/emerald/worth",
-    "score/royal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://a2e.ai",
-  "brand": "A2E AI",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "A2E AI: Free Tier Limits, Face Swaps, But What's the Catch?",
-  "youtube": "https://youtu.be/X75pOjgDJaQ",
-  "format": "first_look",
-  "opener": "If you're looking for a quick free way to test face swaps, voice cloning, and AI avatars, you can keep watching",
-  "title_style": "worth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    140,
-    230,
-    60
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "number/magenta/worth_using",
-    "banner/crimson/scam",
-    "left/charcoal/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://tipalti.com",
   "brand": "Tipalti AP Agent",
   "kind": "review",
@@ -9567,5 +9424,74 @@
    ]
   },
   "youtube": "https://youtu.be/mw1rfoGJ9IM"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-102456-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "ONE MILLION",
+  "hook": [
+   "Everybody thinks getting one million views takes crazy editing and endless work.",
+   "I think they are completely wrong.",
+   "I want to see if a plain white screen can actually reach one million people."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/WzwiDVkOYgM"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "whitescreen:glitched-video-102456-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Glitched Video",
+  "title_base": "{{Glitched Video}}",
+  "format": "error",
+  "comment_word": "ERROR",
+  "hook": [
+   "There is a strange system glitch happening with this video right now...",
+   "It was not supposed to post until tomorrow, but YouTube published it early by mistake.",
+   "Because of the glitch, the system might delete this video in 24 hours."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/SBTFw17YLBY"
+ },
+ {
+  "date": "2026-12-11",
+  "url": "whitescreen:only-67-people-can-comment-102456-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only 67 People Can Comment",
+  "title_base": "Only 67 People Can Comment",
+  "format": "goal",
+  "comment_word": "CLAIMED",
+  "hook": [
+   "There are only sixty-seven spots open in this comment section.",
+   "Once sixty-seven people leave a comment, I'm locking this entire video forever.",
+   "That means if you're watching this right now, you might still have a chance."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/zDLFJsqCeuY"
  }
 ]
