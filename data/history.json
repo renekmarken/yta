@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://tacie.app",
-  "brand": "Tacie",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Tacie: AI Meeting Notes Without Bots, But What's the Catch?",
-  "youtube": "https://youtu.be/mRjcAueTdko",
-  "format": "who_for",
-  "opener": "Here's the catch: Tacie promises to give you meeting notes and answer questions live without putting an awkward recordin",
-  "title_style": "fees",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "tag",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "split/magenta/fees",
-    "left/royal/scam",
-    "score/midnight/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://www.acorns.com",
-  "brand": "Acorns",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "Acorns: $4 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/OHFCjSC_zm0",
-  "format": "fine_print",
-  "opener": "If you already manage a complex stock portfolio or hate monthly subscriptions, you can stop watching right now",
-  "title_style": "catch",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/catch",
-    "left/emerald/worth",
-    "number/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://stiro.ai",
-  "brand": "Stiro",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Stiro: Is It Actually Good? Pricing & Security Reviewed",
-  "youtube": "https://youtu.be/G4ZPgFlE-M8",
-  "format": "five_questions",
-  "opener": "Ever tried to explain a complex software feature to a confused user who won't read your docs? Well, Stiro claims it's an",
-  "title_style": "good",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    255,
-    150,
-    30
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "yes_no/royal/good",
-    "left/midnight/worth",
-    "laptop/emerald/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://www.sofi.com",
-  "brand": "SoFi",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "SoFi: 4.40% APY, But What's the Catch?",
-  "youtube": "https://youtu.be/_HaGqp_IZM4",
-  "format": "pros_cons",
-  "opener": "So, seventeen point one million folks trust these guys, wild right? We're checking out SoFi, a massive online finance hu",
-  "title_style": "catch",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "mac_dark",
-   "caption": "underline",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    0,
-    144,
-    192
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "yes_no/midnight/catch",
-    "score/emerald/worth",
-    "stack/violet/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://monday.com",
   "brand": "monday.com",
   "kind": "review",
@@ -9393,5 +9201,97 @@
    ]
   },
   "youtube": "https://youtu.be/OY0Qb-lV9EI"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:only-you-can-comment-on-this-video-185926-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only YOU can comment on this video",
+  "title_base": "Only YOU can comment on this video",
+  "format": "only",
+  "comment_word": "ACCESS",
+  "hook": [
+   "There's a strange glitch happening on this video right now.",
+   "I set the permissions so almost nobody can type down below.",
+   "To everyone else scrolling past, the comment box is completely blocked."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "tile-red-chat"
+   ]
+  },
+  "youtube": "https://youtu.be/ufus6M2_n00"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:deleted-video-185926-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Video]",
+  "title_base": "[Deleted Video]",
+  "format": "error",
+  "comment_word": "EVIDENCE",
+  "hook": [
+   "Consider this your only proof that this video ever existed.",
+   "Because by midnight tomorrow, I'm pressing delete.",
+   "Not unlisted, not set to private... completely gone from YouTube forever."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/pzcIfDNDJOQ"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:private-video-185926-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "<Private Video>",
+  "title_base": "<Private Video>",
+  "format": "error",
+  "comment_word": "KEY",
+  "hook": [
+   "In less than 24 hours, this video is being set to private.",
+   "You're seeing this right now only because the algorithm decided to show you something hidden.",
+   "Once tomorrow ends, nobody else will ever find this link again."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/yLQ8BtVi2Lg"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:this-video-has-0-likes-185926-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes",
+  "title_base": "This Video Has 0 Likes",
+  "format": "count",
+  "comment_word": "FIRST LIKE",
+  "hook": [
+   "Look down right now.",
+   "Does this video still have 0 likes?",
+   "When I uploaded this, my plan was to see if YouTube would ever recommend a video with literally zero likes."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-thumb_outline",
+    "tile-red-thumb_up",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/xGjib5B3P3Q"
  }
 ]
