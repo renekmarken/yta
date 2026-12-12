@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://tipalti.com",
-  "brand": "Tipalti AP Agent",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Tipalti Review: $99 Start, But What's the Catch?",
-  "youtube": "https://youtu.be/lQzfm4Oic60",
-  "format": "red_flags",
-  "opener": "Alright, let's take a look at Tipalti, where they claim to process over one hundred billion dollars in total payment vol",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    70,
-    140
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "left/crimson/truth",
-    "banner/emerald/scam",
-    "score/royal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://perit.ai",
-  "brand": "Perit Marketplace",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "Perit Marketplace: Custom AI Data, But What's the Catch?",
-  "youtube": "https://youtu.be/MaeFwCEoQ0Q",
-  "format": "first_look",
-  "opener": "Here's the catch: Perit promises custom training data for AI models, but you'll need to jump on a phone call just to get",
-  "title_style": "fees",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    70,
-    140
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "number/charcoal/fees",
-    "yes_no/magenta/worth",
-    "laptop/violet/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://translated.com",
-  "brand": "Translated",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Translated: What to Actually Expect (EXPLAINED)",
-  "youtube": "https://youtu.be/TSUboYXpqWA",
-  "format": "red_flags",
-  "opener": "Here's the thing: Translated claims it's making professional translation super easy by mixing expert human linguists wit",
-  "title_style": "expect",
-  "theme": {
-   "mode": "dark",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "laptop/violet/expect",
-    "split/emerald/worth",
-    "banner/charcoal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://umbrella.pixelegg.me",
-  "brand": "Umbrella",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Umbrella: Mac Audio Recorder Checked, But What's Missing?",
-  "youtube": "https://youtu.be/w41_FEt3CsI",
-  "format": "first_look",
-  "opener": "Ever tried to record audio from just one single app on your Mac without picking up random notification sounds? Alright, ",
-  "title_style": "dont",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    240,
-    144,
-    144
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "split/crimson/dont",
-    "yes_no/magenta/scam",
-    "banner/ocean/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://tacie.app",
   "brand": "Tacie",
   "kind": "review",
@@ -9493,5 +9301,97 @@
    ]
   },
   "youtube": "https://youtu.be/zDLFJsqCeuY"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:this-video-will-be-deleted-tomorrow-034104-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Be Deleted Tomorrow",
+  "title_base": "This Video Will Be Deleted Tomorrow",
+  "format": "deadline",
+  "comment_word": "SURVIVOR",
+  "hook": [
+   "Tomorrow, this video is officially getting deleted.",
+   "Not set to unlisted, not made private... completely deleted forever.",
+   "Once tomorrow comes, this link will lead to nothing."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/rcqiU3dnCl4"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-034104-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "SURVIVE",
+  "hook": [
+   "This video is officially scheduled to self-destruct in 24 hours.",
+   "At this exact time tomorrow, it's getting wiped from YouTube forever.",
+   "Nobody will ever be able to watch it again... unless we break the timer."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/cJ7E9Ma5aFU"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:cursed-video-034104-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Cursed Video]",
+  "title_base": "[Cursed Video]",
+  "format": "error",
+  "comment_word": "UNLOCKED",
+  "hook": [
+   "You weren't supposed to see this video today.",
+   "In fact, less than one percent of people will ever get this recommended to their feed.",
+   "There's a weird rumor about this file."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/XFyTlpHKx8w"
+ },
+ {
+  "date": "2026-12-12",
+  "url": "whitescreen:video-unavailable-034104-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "BYPASS",
+  "hook": [
+   "Right now, this video is supposed to say unavailable.",
+   "If you’re hearing my voice, you somehow bypassed the system screen.",
+   "I’m running a quick test this weekend to see how long a broken upload stays visible."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/OY0Qb-lV9EI"
  }
 ]
