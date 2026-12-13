@@ -1,196 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://monday.com",
-  "brand": "monday.com",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Monday.com: $9 Seats, But What's the Catch?",
-  "youtube": "https://youtu.be/-zzbI5Yb3WY",
-  "format": "five_questions",
-  "opener": "Here's the catch: Monday",
-  "title_style": "legit",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "mac_dark",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    240,
-    192,
-    0
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "score",
-   "thumb_accent": [
-    240,
-    192,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "score/royal/legit",
-    "laptop/emerald/worth",
-    "yes_no/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://www.klaviyo.com",
-  "brand": "Klaviyo",
-  "kind": "review",
-  "story_url": null,
-  "category": "marketing",
-  "title": "Klaviyo: Legit or Overhyped? Pricing and Features Reviewed",
-  "youtube": "https://youtu.be/_O_b_-LwtHQ",
-  "format": "five_questions",
-  "opener": "Ever wonder why every big online store uses the exact same marketing tools? Alright, let's take a look at Klaviyo, an au",
-  "title_style": "legit",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    169,
-    94,
-    94
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "score/royal/legit",
-    "number/magenta/scam",
-    "stack/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://gusto.com",
-  "brand": "Gusto",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Gusto: $49 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/LcLmy__hB10",
-  "format": "pros_cons",
-  "opener": "Ever wondered if running payroll for your small business could actually feel easy instead of terrifying? Stick around, b",
-  "title_style": "catch",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "glass",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    240,
-    72,
-    48
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "banner/emerald/catch",
-    "laptop/midnight/worth",
-    "left/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://youart.ai",
-  "brand": "YouArt",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "YouArt: $7.99 AI Studio, But What's the Catch?",
-  "youtube": "https://youtu.be/VcTGkDUVOqE",
-  "format": "pros_cons",
-  "opener": "YouArt claims it's an all-in-one AI creative studio where you can generate images and videos using models like Midjourne",
-  "title_style": "good",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "mac_dark",
-   "caption": "glass",
-   "bg": "mesh",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    212,
-    0
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "yes_no/midnight/good",
-    "number/emerald/scam",
-    "laptop/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://someonewashere.app",
   "brand": "Someone Was Here",
   "kind": "review",
@@ -9293,5 +9103,97 @@
    ]
   },
   "youtube": "https://youtu.be/xGjib5B3P3Q"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:removed-video-075658-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Removed Video]",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "ARCHIVED",
+  "hook": [
+   "By this time tomorrow, this video won't exist.",
+   "I set a timer for 24 hours, and when it runs out, I'm hitting remove.",
+   "Not private... not unlisted... completely removed."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/oUVbEEFoets"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:only-you-can-watch-this-video-075658-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only You Can Watch This Video",
+  "title_base": "Only You Can Watch This Video",
+  "format": "only",
+  "comment_word": "CHOSEN",
+  "hook": [
+   "Out of everyone scrolling right now, the algorithm chose you.",
+   "This video isn't showing up on anyone else's feed yet.",
+   "I set up a weird test to see how long it takes for a single person to interact with it."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility",
+    "tile-red-visibility",
+    "emoji-eye"
+   ]
+  },
+  "youtube": "https://youtu.be/j2Fowcd2H9o"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:deleted-content-075658-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "LOST FILE",
+  "hook": [
+   "You’re looking at what’s about to become deleted content.",
+   "I set a timer to wipe this video completely off YouTube this Wednesday.",
+   "Once that timer runs out... nobody can ever watch this again."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/U-e67K69AG0"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:this-video-has-0-comments-075658-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Comments",
+  "title_base": "This Video Has 0 Comments",
+  "format": "count",
+  "comment_word": "BREAK IT",
+  "hook": [
+   "Check the comment counter on this video right now.",
+   "If it still says zero, you found something that almost never happens on YouTube.",
+   "Usually, the algorithm pushes new uploads to hundreds of feeds in seconds."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-chat_outline",
+    "tile-red-chat",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/3XJGvAEkX_8"
  }
 ]
