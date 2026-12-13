@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "url": "https://someonewashere.app",
-  "brand": "Someone Was Here",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "Someone Was Here: Is It Worth Using?",
-  "youtube": "https://youtu.be/JZxxiFHTK0M",
-  "format": "pros_cons",
-  "opener": "Ever wonder who sneaks a peek at your laptop when you grab a coffee? Someone Was Here is a Mac app promising to snap a p",
-  "title_style": "scam",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    219,
-    43,
-    43
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/scam",
-    "yes_no/magenta/worth",
-    "banner/crimson/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://rivet.dev",
-  "brand": "Rivet",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Rivet: $0 Control Plane, But What's the Catch?",
-  "youtube": "https://youtu.be/gCbQ36pBJf4",
-  "format": "five_questions",
-  "opener": "Did you know Rivet claims p99 cold starts of just 4",
-  "title_style": "catch",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "mac_dark",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    94,
-    58
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "stack/ocean/catch",
-    "laptop/emerald/worth",
-    "banner/royal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://seldon.dev",
-  "brand": "Seldon",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Seldon: Legit or Overhyped? The Fine Print Check",
-  "youtube": "https://youtu.be/FqHpzZVS9kA",
-  "format": "fine_print",
-  "opener": "If you're looking for a fully launched, ready-to-buy AI report platform for your business, you can probably stop watchin",
-  "title_style": "legit",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "mac_dark",
-   "caption": "bar",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "yes_no/emerald/legit",
-    "laptop/midnight/scam",
-    "left/violet/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
-  "url": "https://quotedpart.com",
-  "brand": "QuotedPart",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "QuotedPart: Is This AI Quoting Tool Actually Worth It?",
-  "youtube": "https://youtu.be/TKrP-MjUMmQ",
-  "format": "five_questions",
-  "opener": "Here's the catch: QuotedPart promises to price customer drawings using your shop rates in under sixty seconds, but you'l",
-  "title_style": "before",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "pill",
-   "bg": "spotlight",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "banner/emerald/before",
-    "split/charcoal/worth",
-    "laptop/violet/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-15",
   "url": "https://openvibe.dev",
   "brand": "OpenVibe",
   "kind": "review",
@@ -9195,5 +9004,97 @@
    ]
   },
   "youtube": "https://youtu.be/3XJGvAEkX_8"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:face-reveal-234303-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal...",
+  "title_base": "Face Reveal...",
+  "format": "reveal",
+  "comment_word": "SHOW YOURSELF",
+  "hook": [
+   "I've never shown what I look like on this channel.",
+   "Every single video has just been my voice and this plain screen.",
+   "But people keep commenting that I'm too scared to ever show my face."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/U-AHZX4kO6s"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:private-video-234303-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "VAULT",
+  "hook": [
+   "By tomorrow night, this video is going private forever.",
+   "I'm setting a timer right now.",
+   "Once the clock hits midnight tomorrow, I'm locking this video away."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/_jTGpbaf1Ps"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:this-video-has-1-view-234303-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 1 View",
+  "title_base": "This Video Has 1 View",
+  "format": "count",
+  "comment_word": "FIRST VIEW",
+  "hook": [
+   "If your screen says 1 view right now, you caught this at the exact second it went live.",
+   "Most people will scroll past this when it already has thousands of views.",
+   "But right now... it's just you and that single view on the counter."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-visibility",
+    "emoji-bar_chart"
+   ]
+  },
+  "youtube": "https://youtu.be/WpQGC_T2LUI"
+ },
+ {
+  "date": "2026-12-13",
+  "url": "whitescreen:this-video-has-5-comments-234303-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 5 Comments",
+  "title_base": "This Video Has 5 Comments",
+  "format": "count",
+  "comment_word": "LUCKY FIVE",
+  "hook": [
+   "Right now, this video has exactly 5 comments.",
+   "But honestly... that's not going to last much longer.",
+   "I want to run a quick test before tomorrow morning."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-chat",
+    "tile-dark-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/u0STMuV8hAo"
  }
 ]
