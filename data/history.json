@@ -1,196 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "url": "https://openvibe.dev",
-  "brand": "OpenVibe",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "OpenVibe: Legit AI Tool or Confusing Game Sandbox?",
-  "youtube": "https://youtu.be/NuNF9piEhSU",
-  "format": "five_questions",
-  "opener": "Ever wonder what you're actually getting when a site loads up a basic physics sandbox with zero explanation? Today we're",
-  "title_style": "legit",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "yes_no/ocean/legit",
-    "banner/midnight/worth",
-    "left/royal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://nominal.io",
-  "brand": "Nominal",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Nominal Review: $240M Hardware Platform, But What's the Catch?",
-  "youtube": "https://youtu.be/OBYF457EPUE",
-  "format": "red_flags",
-  "opener": "Here's the catch: Nominal promises to be the ultimate hardware intelligence platform for engineering teams, but it's bui",
-  "title_style": "truth",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    212,
-    0
-   ],
-   "transitions": [
-    "squeezeh",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "score/violet/truth",
-    "split/ocean/worth",
-    "number/midnight/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://rodeo.so",
-  "brand": "Rodeo",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Rodeo: $3 Pricing, Notion Alternative, But What's the Catch?",
-  "youtube": "https://youtu.be/Yy8f5Dl0DWA",
-  "format": "who_for",
-  "opener": "Rodeo claims it's an all-in-one Notion alternative for docs, wikis, and databases that keep up with your team",
-  "title_style": "fees",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    54,
-    95,
-    221
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "score",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "score/violet/fees",
-    "split/magenta/scam",
-    "number/ocean/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://fundivi.com",
-  "brand": "fundivi",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Fundivi Honest Review: Fast Business Loans & Hidden Catches",
-  "youtube": "https://youtu.be/8dsWBMTODOI",
-  "format": "pros_cons",
-  "opener": "Ever notice how applying for business funding usually feels like shouting into a void? Fundivi claims they can get you f",
-  "title_style": "honest",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    170,
-    255
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    170,
-    255
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "laptop/crimson/worth",
-    "score/royal/scam",
-    "number/magenta/catch"
-   ]
-  }
- },
- {
   "date": "2026-11-16",
   "url": "https://relay.so",
   "brand": "Relay",
@@ -9096,5 +8905,97 @@
    ]
   },
   "youtube": "https://youtu.be/u0STMuV8hAo"
+ },
+ {
+  "date": "2026-12-14",
+  "url": "whitescreen:i-m-deleting-this-in-2-days-110236-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "I'm Deleting This in 2 Days...",
+  "title_base": "I'm Deleting This in 2 Days...",
+  "format": "deadline",
+  "comment_word": "SAVE",
+  "hook": [
+   "I'm deleting this video in exactly two days.",
+   "When Wednesday arrives, this entire upload will be gone forever.",
+   "But before the timer runs out, I want to run a quick experiment."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/21RraOoa-Bw"
+ },
+ {
+  "date": "2026-12-14",
+  "url": "whitescreen:video-unavailable-110236-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "GLITCH",
+  "hook": [
+   "You shouldn’t be able to watch this right now.",
+   "According to my screen, this upload failed and says unavailable.",
+   "But somehow, it slipped through the crack and landed on your feed."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/VKq24WhwG9c"
+ },
+ {
+  "date": "2026-12-14",
+  "url": "whitescreen:first-comment-gets-pinned-110236-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "First Comment Gets Pinned",
+  "title_base": "First Comment Gets Pinned",
+  "format": "pin",
+  "comment_word": "CLAIMED",
+  "hook": [
+   "Nobody is pinned at the top of this video yet... and that spot might belong to you.",
+   "Usually that spot stays empty, or I keep it for myself.",
+   "But for this video, I'm giving it away forever."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/-SBPiGbpsjM"
+ },
+ {
+  "date": "2026-12-14",
+  "url": "whitescreen:cursed-video-110236-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Cursed Video]",
+  "title_base": "[Cursed Video]",
+  "format": "error",
+  "comment_word": "IMMUNE",
+  "hook": [
+   "If this video appeared on your screen right now, don't scroll away yet.",
+   "People in my comments have been calling this upload cursed all morning.",
+   "The rumor is that anyone who watches this and ignores it gets bad luck in their algorithm."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/7ZGupXh777Y"
  }
 ]
