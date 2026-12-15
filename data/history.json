@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://relay.so",
-  "brand": "Relay",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Relay: $0 Community Tier, But What's the Catch?",
-  "youtube": "https://youtu.be/OOeHVliZDIo",
-  "format": "first_look",
-  "opener": "Alright, ever wonder why some PHP sites load instantly while others crawl? Today we're looking at Relay, which claims to",
-  "title_style": "fees",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    170,
-    255
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "left/midnight/fees",
-    "score/charcoal/worth",
-    "laptop/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://open.cx",
-  "brand": "Open",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Open: $0.75 Resolutions, But What's the Catch?",
-  "youtube": "https://youtu.be/isJ_LSHrdl4",
-  "format": "first_look",
-  "opener": "Open claims it can resolve 77 percent of customer support across chat, email, voice, and outbound instantly",
-  "title_style": "expect",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "mesh",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    150,
-    30
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "number/royal/expect",
-    "score/crimson/worth",
-    "laptop/violet/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://wipecraft.com",
-  "brand": "Wipecraft",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "Wipecraft: What to Actually Expect (EXPLAINED)",
-  "youtube": "https://youtu.be/ffs3o7CUv_E",
-  "format": "red_flags",
-  "opener": "Ever wonder if Wipecraft is actually a privacy tool or something completely different? Honestly, looking at the site, it",
-  "title_style": "expect",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "laptop/magenta/expect",
-    "number/midnight/worth",
-    "yes_no/emerald/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.malwarebytes.com",
-  "brand": "Malwarebytes",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "Malwarebytes Review: $60 Pricing, No-Logs Claims & Verdict",
-  "youtube": "https://youtu.be/JtJJ17MBD2g",
-  "format": "red_flags",
-  "opener": "Over on the homepage, Malwarebytes claims it blocked over forty-nine million pieces of malware and malicious programs in",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "bar",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "number",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "number/violet/worth",
-    "split/midnight/scam",
-    "yes_no/charcoal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://www.notion.so",
   "brand": "Notion",
   "kind": "review",
@@ -8997,5 +8805,97 @@
    ]
   },
   "youtube": "https://youtu.be/7ZGupXh777Y"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-083132-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "SURVIVE",
+  "hook": [
+   "This video is officially programmed to self-destruct in exactly 24 hours.",
+   "At this exact time tomorrow, it's getting wiped from YouTube forever.",
+   "Nobody will ever be able to watch it again..."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/67H7qD2FgdU"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "whitescreen:unlisted-video-083132-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Unlisted Video]",
+  "title_base": "[Unlisted Video]",
+  "format": "error",
+  "comment_word": "FOUND IT",
+  "hook": [
+   "You’re not supposed to have this link.",
+   "This video is completely unlisted right now.",
+   "YouTube never pushed it to your feed, and it won’t appear in search results."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-link",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/h9R7r-YJqZE"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "whitescreen:deleted-video-083132-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Video]",
+  "title_base": "[Deleted Video]",
+  "format": "error",
+  "comment_word": "WITNESS",
+  "hook": [
+   "You have 48 hours before this video disappears forever.",
+   "I'm testing to see who finds it before it's gone.",
+   "Most people will never know this existed."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/s_UFj7WuMbE"
+ },
+ {
+  "date": "2026-12-15",
+  "url": "whitescreen:this-video-has-0-likes-083132-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes",
+  "title_base": "This Video Has 0 Likes",
+  "format": "count",
+  "comment_word": "BROKEN",
+  "hook": [
+   "Look down at the like button right now.",
+   "Is it still sitting at zero, or did someone already ruin it?",
+   "I posted this with one simple goal: to see how long a video could survive with literally zero likes."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-thumb_outline",
+    "tile-red-thumb_up",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/6IX53eJfy0g"
  }
 ]
