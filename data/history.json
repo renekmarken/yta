@@ -1,150 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://www.semrush.com",
-  "brand": "Semrush",
-  "kind": "review",
-  "story_url": null,
-  "category": "marketing",
-  "title": "Semrush: Watch This Before You Sign Up",
-  "youtube": "https://youtu.be/_8N0m2NLEqI",
-  "format": "fine_print",
-  "opener": "Are big marketing tools like Semrush actually worth their heavy monthly price tag, or are you mostly paying for shiny fe",
-  "title_style": "before",
-  "theme": {
-   "mode": "light",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    192,
-    144,
-    240
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "logo_pop",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "stack/violet/before",
-    "number/emerald/scam",
-    "laptop/magenta/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.opendoor.com",
-  "brand": "Opendoor",
-  "kind": "review",
-  "story_url": null,
-  "category": "real-estate",
-  "title": "Opendoor: Cash Offers or Hidden Catch?",
-  "youtube": "https://youtu.be/Mh84ARfmykM",
-  "format": "five_questions",
-  "opener": "Opendoor claims you can sell your house twice as fast as a traditional sale without any staging or endless open houses",
-  "title_style": "legit",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/legit",
-    "split/ocean/scam",
-    "left/royal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.hostinger.com",
-  "brand": "Hostinger",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "Hostinger Review: Is the $1.99 Deal Worth It?",
-  "youtube": "https://youtu.be/r5yYX7K9izk",
-  "format": "who_for",
-  "opener": "Hostinger promises you can launch and grow your business with one platform starting at just a dollar ninety-nine a month",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "inter",
-   "accent": [
-    109,
-    65,
-    219
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "banner",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "banner/emerald/truth",
-    "score/royal/worth",
-    "laptop/midnight/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://www.freelancer.com",
   "brand": "Freelancer",
   "kind": "review",
@@ -8725,5 +8581,74 @@
    ]
   },
   "youtube": "https://youtu.be/jOqz4KFVPto"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:removed-video-224028-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Removed Video]",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "REMOVED",
+  "hook": [
+   "I'm removing this video the moment it reaches 5,000 likes.",
+   "Most people want their videos to stay up forever...",
+   "but I want to see how fast you can force me to hit remove."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/ZfBuaD04PhA"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:deleted-content-224028-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "VANISHED",
+  "hook": [
+   "In 48 hours, this upload becomes deleted content.",
+   "I’m permanently erasing it from the channel this Friday.",
+   "Once it's gone, no link or search will ever bring it back."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/K58njdNWgFc"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:don-t-watch-this-video-twice-224028-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Don't Watch This Video Twice",
+  "title_base": "Don't Watch This Video Twice",
+  "format": "dare",
+  "comment_word": "FIRST PASS",
+  "hook": [
+   "This video has a very strict rule.",
+   "You're only allowed to watch it once.",
+   "If this video ever shows up on your feed again... you officially broke the rule."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-replay",
+    "tile-red-replay",
+    "tile-dark-replay"
+   ]
+  },
+  "youtube": "https://youtu.be/KXwsUga3uBU"
  }
 ]
