@@ -1,198 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://www.notion.so",
-  "brand": "Notion",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Notion Honest Review: $0 Free Plan, But Is It Worth It?",
-  "youtube": "https://youtu.be/HcI5NhWPtiM",
-  "format": "red_flags",
-  "opener": "Alright, Notion claims it's the ultimate AI workspace where teams and agents jam together",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    170,
-    255
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "split",
-   "highlight": "underline",
-   "thumb": "score",
-   "thumb_accent": [
-    0,
-    170,
-    255
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "score/midnight/worth",
-    "number/royal/scam",
-    "banner/violet/truth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.anthropic.com",
-  "brand": "Anthropic",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Anthropic: Worth Using It? Let's Check the Fine Print",
-  "youtube": "https://youtu.be/f_TG5Nxykdk",
-  "format": "red_flags",
-  "opener": "So, Anthropic promises top-tier artificial intelligence focused heavily on safety, but it's competing against massive te",
-  "title_style": "worth",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "left",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "left/midnight/worth_using",
-    "split/magenta/scam",
-    "yes_no/charcoal/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.digitalocean.com",
-  "brand": "DigitalOcean",
-  "kind": "review",
-  "story_url": null,
-  "category": "hosting",
-  "title": "DigitalOcean: Transparent Pricing, But What's the Catch?",
-  "youtube": "https://youtu.be/uVZXy4X2lRg",
-  "format": "pros_cons",
-  "opener": "Ever wonder if setting up cloud servers and AI tools could actually be simple instead of an endless headache? Today we'r",
-  "title_style": "fees",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "tag",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    120,
-    240
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "left/crimson/fees",
-    "stack/royal/scam",
-    "score/violet/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://padrail.app",
-  "brand": "Padrail",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Padrail Honest Review: Free Mac Trackpad Edges Worth It?",
-  "youtube": "https://youtu.be/KGeNt1tBK6M",
-  "format": "red_flags",
-  "opener": "Padrail claims it turns the edges of your MacBook trackpad into useful controls",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    72,
-    192,
-    144
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "fade_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "number/royal/worth",
-    "score/charcoal/scam",
-    "banner/midnight/catch"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://bytedance.com",
   "brand": "ByteDance",
   "kind": "review",
@@ -8897,5 +8705,97 @@
    ]
   },
   "youtube": "https://youtu.be/6IX53eJfy0g"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:glitched-video-035439-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Glitched Video]",
+  "title_base": "[Glitched Video]",
+  "format": "error",
+  "comment_word": "GLITCH CODE",
+  "hook": [
+   "This video just broke the upload schedule completely.",
+   "It wasn't supposed to go live for another three weeks...",
+   "but a major system glitch pushed it out early today."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/ijj8Y9MXssU"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:this-video-will-be-deleted-tomorrow-035439-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Be Deleted Tomorrow",
+  "title_base": "This Video Will Be Deleted Tomorrow",
+  "format": "deadline",
+  "comment_word": "SURVIVOR",
+  "hook": [
+   "Tomorrow, this video is officially getting deleted.",
+   "Not set to unlisted, not made private... completely deleted forever.",
+   "Once tomorrow comes, this link will lead to nothing."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/2u12ENQp4tw"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:this-video-will-self-destruct-in-24-hour-035439-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Will Self Destruct In 24 Hours...",
+  "title_base": "This Video Will Self Destruct In 24 Hours...",
+  "format": "deadline",
+  "comment_word": "SURVIVE",
+  "hook": [
+   "This video has a countdown timer running right now.",
+   "And in exactly 24 hours, it's getting permanently deleted from YouTube.",
+   "Nobody will ever be able to find it again."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-timer",
+    "tile-dark-timer",
+    "emoji-stopwatch"
+   ]
+  },
+  "youtube": "https://youtu.be/OYdj_p5x4e8"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:the-weirdest-comment-gets-pinned-035439-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "The WEIRDEST Comment Gets Pinned...",
+  "title_base": "The WEIRDEST Comment Gets Pinned...",
+  "format": "pin",
+  "comment_word": "THE WEIRDEST COMMENT",
+  "hook": [
+   "I'm going to pin the absolute weirdest comment on this entire video...",
+   "No normal sentences, no simple greetings... just pure randomness.",
+   "It could be a strange thought, a weird word, or something that makes zero sense."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/8hoqkGukCss"
  }
 ]
