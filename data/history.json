@@ -1,147 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://bytedance.com",
-  "brand": "ByteDance",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "ByteDance AI Tools: What to Actually Expect",
-  "youtube": "https://youtu.be/BsmysRxh6TE",
-  "format": "pros_cons",
-  "opener": "ByteDance claims it's an innovative global technology company serving users across over 150 markets with a mission to in",
-  "title_style": "expect",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "bar",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "score",
-   "thumb_accent": [
-    140,
-    230,
-    60
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "score/charcoal/expect",
-    "yes_no/midnight/scam",
-    "stack/magenta/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://tinyvalencia.com",
-  "brand": "Tiny Valencia",
-  "kind": "review",
-  "story_url": null,
-  "category": "real-estate",
-  "title": "Tiny València: $0 Map, But What's the Catch?",
-  "youtube": "https://youtu.be/C4O1cstnJL0",
-  "format": "first_look",
-  "opener": "Ever wonder what a massive European city looks like when it's entirely hand-painted in pixel art? Alright, let's take a ",
-  "title_style": "dont",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "tag",
-   "bg": "mesh",
-   "head_font": "poppins",
-   "accent": [
-    31,
-    115,
-    178
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "split/charcoal/dont",
-    "yes_no/crimson/worth",
-    "banner/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://cal.com",
-  "brand": "Cal.com",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Is Cal.com Actually Worth It? Honest Review",
-  "youtube": "https://youtu.be/D0dBxKB1_b8",
-  "format": "five_questions",
-  "opener": "If you're looking for a simple, completely offline calendar or a paper planner, stop watching right now",
-  "title_style": "actually",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    122,
-    92,
-    255
-   ],
-   "transitions": [
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "laptop/ocean/worth",
-    "left/violet/scam",
-    "yes_no/royal/works"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://www.semrush.com",
   "brand": "Semrush",
   "kind": "review",
@@ -8797,5 +8656,74 @@
    ]
   },
   "youtube": "https://youtu.be/8hoqkGukCss"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:video-unavailable-151720-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "UNLOCKED",
+  "hook": [
+   "This video was never supposed to show up on your screen.",
+   "On my dashboard, it literally says video unavailable.",
+   "It was supposed to stay locked in draft until tomorrow morning..."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/9I0mk6SpM2g"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:watch-this-before-it-s-gone-151720-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Watch This Before It's Gone...",
+  "title_base": "Watch This Before It's Gone...",
+  "format": "deadline",
+  "comment_word": "CAUGHT IT",
+  "hook": [
+   "Most people will never see this upload.",
+   "Because the second this video hits 5,000 likes, it's getting deleted forever.",
+   "I'm not saving it, and I'm not bringing it back."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
+   ]
+  },
+  "youtube": "https://youtu.be/bX0t-Ln2vQw"
+ },
+ {
+  "date": "2026-12-16",
+  "url": "whitescreen:private-video-151720-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "TIME LOCK",
+  "hook": [
+   "This video is getting set to private in 48 hours.",
+   "I'm locking it away until January.",
+   "But before the lock turns on, I want to test something."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/jOqz4KFVPto"
  }
 ]
