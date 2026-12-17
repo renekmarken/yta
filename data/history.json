@@ -1,102 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://clive.ai",
-  "brand": "Clive",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Clive AI Honest Review: Free Chapter, Pros, Cons & Verdict",
-  "youtube": "https://youtu.be/WVDog_s-474",
-  "format": "first_look",
-  "opener": "Here's the catch: it's not actually an app or a software tool you download, but rather a hub for a book about AI",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    83,
-    103,
-    123
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "score/midnight/worth",
-    "banner/royal/scam",
-    "yes_no/emerald/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://bay.security",
-  "brand": "Bay",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Bay: Is It Actually Good for AI Security?",
-  "youtube": "https://youtu.be/0LmWVz8esVs",
-  "format": "first_look",
-  "opener": "Here's the thing: everyone wants artificial intelligence everywhere right now, but keeping track of it's a total headach",
-  "title_style": "good",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    29,
-    123,
-    123
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "banner/midnight/good",
-    "laptop/violet/worth",
-    "score/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://investor.vanguard.com",
   "brand": "Vanguard",
   "kind": "review",
@@ -8453,5 +8357,51 @@
    ]
   },
   "youtube": "https://youtu.be/_ePrPa0U6cY"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:video-unavailable-154517-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Video Unavailable]",
+  "title_base": "[Video Unavailable]",
+  "format": "error",
+  "comment_word": "I BROKE IT",
+  "hook": [
+   "If you're watching this right now, your feed is officially broken.",
+   "Because everywhere else on YouTube, this link says video unavailable.",
+   "It was supposed to get taken down twenty minutes ago, but somehow you slipped through the cracks."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-error_outline",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/_NA9JjjZfsQ"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:locked-video-154517-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Locked Video]",
+  "title_base": "[Locked Video]",
+  "format": "error",
+  "comment_word": "LOCKED IN",
+  "hook": [
+   "Only five hundred people will ever comment on this video.",
+   "Because the second we hit five hundred comments... I'm locking this entire section forever.",
+   "No new comments, no replies, and no second chances."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/o_QqhqRIxpI"
  }
 ]
