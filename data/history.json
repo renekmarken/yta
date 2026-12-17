@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://www.freelancer.com",
-  "brand": "Freelancer",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "Freelancer: 3% Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/e6gcKROhn-c",
-  "format": "who_for",
-  "opener": "Ever wonder if you can get quality work done on Freelancer without blowing your budget or getting scammed? Stick around,",
-  "title_style": "catch",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "floating",
-   "caption": "glass",
-   "bg": "spotlight",
-   "head_font": "interdisplay",
-   "accent": [
-    24,
-    168,
-    240
-   ],
-   "transitions": [
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "spotlight",
-   "thumb": "stack",
-   "thumb_accent": [
-    24,
-    168,
-    240
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "stack/midnight/catch",
-    "laptop/violet/worth",
-    "yes_no/royal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://1password.com",
-  "brand": "1Password",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "1Password Review: Enterprise Claims vs Fine Print",
-  "youtube": "https://youtu.be/B64VoaFTrnI",
-  "format": "fine_print",
-  "opener": "If you're looking for a completely free tool with zero enterprise features, you can stop watching right now",
-  "title_style": "truth",
-  "theme": {
-   "mode": "light",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "interdisplay",
-   "accent": [
-    255,
-    212,
-    0
-   ],
-   "transitions": [
-    "circleopen",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "fade_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "stack/ocean/truth",
-    "left/emerald/worth",
-    "laptop/charcoal/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://alibaba.com",
-  "brand": "Alibaba.com",
-  "kind": "review",
-  "story_url": null,
-  "category": "business-tools",
-  "title": "Is Alibaba.com Actually Worth It for Sourcing?",
-  "youtube": "https://youtu.be/D9jMvjfzlxk",
-  "format": "fine_print",
-  "opener": "Ever wonder if sourcing products on Alibaba is actually smooth or just a huge headache? The platform claims it connects ",
-  "title_style": "actually",
-  "theme": {
-   "mode": "light",
-   "layout": "side",
-   "frame": "floating",
-   "caption": "pill",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    161,
-    105,
-    105
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "laptop/magenta/worth",
-    "yes_no/ocean/scam",
-    "left/midnight/good"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://teachbetter.ai",
-  "brand": "TeachBetter.ai",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "TeachBetter.ai Review: $3 AI Platform, But Is It Worth It?",
-  "youtube": "https://youtu.be/OjbiCMJC8mQ",
-  "format": "who_for",
-  "opener": "If you're a busy teacher drowning in lesson plans, you'll want to keep watching",
-  "title_style": "truth",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "floating",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "inter",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    70,
-    140
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "stack/violet/truth",
-    "left/midnight/worth",
-    "laptop/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://www.creditkarma.com",
   "brand": "Credit Karma",
   "kind": "review",
@@ -8650,5 +8459,97 @@
    ]
   },
   "youtube": "https://youtu.be/KXwsUga3uBU"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:this-video-has-0-comments-025308-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Comments",
+  "title_base": "This Video Has 0 Comments",
+  "format": "count",
+  "comment_word": "FIRST ONE",
+  "hook": [
+   "Right now, this comment section is completely empty.",
+   "There's not a single word down there.",
+   "And I want to see how long it stays that way."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-chat_outline",
+    "tile-red-chat",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/yR4ROvSIq1A"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:first-comment-gets-pinned-025308-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "First Comment Gets Pinned",
+  "title_base": "First Comment Gets Pinned",
+  "format": "pin",
+  "comment_word": "PIN ME",
+  "hook": [
+   "Right now, there is nobody pinned at the top of this comment section.",
+   "That empty spot has been sitting there since the second I uploaded this.",
+   "And today, I’m giving it to whoever gets here first."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-push_pin",
+    "tile-dark-push_pin",
+    "emoji-pushpin"
+   ]
+  },
+  "youtube": "https://youtu.be/ZnhkWf_wOv4"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:secret-video-025308-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "SECRET VIDEO",
+  "title_base": "SECRET VIDEO",
+  "format": "goal",
+  "comment_word": "FOUND IT",
+  "hook": [
+   "You just found a video you weren't supposed to find.",
+   "I hid this on the channel without any tags, just to see if anyone would ever discover it.",
+   "And somehow, the algorithm pushed it right to your screen."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility_off",
+    "tile-red-visibility_off",
+    "tile-dark-visibility_off"
+   ]
+  },
+  "youtube": "https://youtu.be/_CD0Zq1JCDo"
+ },
+ {
+  "date": "2026-12-17",
+  "url": "whitescreen:only-you-can-watch-this-video-025308-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Only You Can Watch This Video",
+  "title_base": "Only You Can Watch This Video",
+  "format": "only",
+  "comment_word": "JUST ME",
+  "hook": [
+   "If this video appeared on your screen, don't swipe away.",
+   "Because right now... you might be the only person watching this.",
+   "Earlier today, I tweaked my upload settings for a weird experiment."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility",
+    "tile-red-visibility",
+    "emoji-eye"
+   ]
+  },
+  "youtube": "https://youtu.be/6FKVcyeiGkE"
  }
 ]
