@@ -1,101 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "url": "https://axonnic.com",
-  "brand": "Axonnic",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Axonnic: $8,000 Robot Sleeves, But Is It Worth It?",
-  "youtube": "https://youtu.be/XWkiZxl53W8",
-  "format": "who_for",
-  "opener": "Ever wonder how factories automate tasks needing a human touch? Here's the catch: Axonnic claims its EMG sleeve records ",
-  "title_style": "scam",
-  "theme": {
-   "mode": "dark",
-   "layout": "side",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    216,
-    72,
-    24
-   ],
-   "transitions": [
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "stack/violet/scam",
-    "left/midnight/worth",
-    "banner/magenta/catch"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://openframe.ai",
-  "brand": "OpenFrame",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "OpenFrame: Worth Using It? An Honest First Look",
-  "youtube": "https://youtu.be/FnQgh2b1CJY",
-  "format": "first_look",
-  "opener": "If you're just running a regular solo blog or a small local shop that doesn't manage IT services, you should stop watchi",
-  "title_style": "worth",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "aurora",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "laptop/crimson/worth_using",
-    "yes_no/emerald/scam",
-    "banner/violet/works"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
   "url": "https://degla.ai",
   "brand": "Degla AI",
   "kind": "review",
@@ -8204,5 +8109,51 @@
    ]
   },
   "youtube": "https://youtu.be/IDIFzmpSgHI"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-won-t-get-1-million-views-154232-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1 Million Views",
+  "title_base": "This Video Won't Get 1 Million Views",
+  "format": "goal",
+  "comment_word": "ONE MILLION",
+  "hook": [
+   "Everybody thinks getting one million views takes crazy editing and endless work.",
+   "I think they are completely wrong.",
+   "I want to see if a plain white screen can actually reach one million people."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-bar_chart",
+    "crossed"
+   ]
+  },
+  "youtube": "https://youtu.be/gX7YlcJiyuY"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:glitched-video-154232-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Glitched Video]",
+  "title_base": "[Glitched Video]",
+  "format": "error",
+  "comment_word": "SYSTEM ERROR",
+  "hook": [
+   "Your screen isn't broken... but this upload definitely is.",
+   "YouTube's system glitched and posted this video without any title format.",
+   "It wasn't even supposed to go public until January."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/10YdfDM_6i4"
  }
 ]
