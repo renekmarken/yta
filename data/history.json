@@ -1,197 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "url": "https://mailchimp.com",
-  "brand": "Mailchimp",
-  "kind": "review",
-  "story_url": null,
-  "category": "marketing",
-  "title": "Mailchimp: Is It Actually Good?",
-  "youtube": "https://youtu.be/nn8NsF4lXRE",
-  "format": "pros_cons",
-  "opener": "Alright, have you ever noticed how the site claims a four and a half star rating based on over thirty-three thousand rev",
-  "title_style": "good",
-  "theme": {
-   "mode": "light",
-   "layout": "full",
-   "frame": "floating",
-   "caption": "tag",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    140,
-    230,
-    60
-   ],
-   "transitions": [
-    "coverleft",
-    "revealright"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "yes_no/charcoal/good",
-    "banner/emerald/worth",
-    "number/ocean/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://context.dev",
-  "brand": "Context.dev",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Context.dev: $0 Free Tier, But What's the Catch?",
-  "youtube": "https://youtu.be/KHI0q-lVdgY",
-  "format": "red_flags",
-  "opener": "Ever wonder how AI agents pull live data from the web without crashing? Context",
-  "title_style": "dont",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    33,
-    102,
-    217
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "banner",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "banner/royal/dont",
-    "split/magenta/scam",
-    "yes_no/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.toptal.com",
-  "brand": "Toptal",
-  "kind": "review",
-  "story_url": null,
-  "category": "freelancing",
-  "title": "Toptal: Top 3% Talent, But What's the Catch?",
-  "youtube": "https://youtu.be/_3PT5uhIhOk",
-  "format": "red_flags",
-  "opener": "Ever wonder if you can actually hire top tier talent without sorting through endless unqualified resumes? Toptal claims ",
-  "title_style": "before",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "underline",
-   "bg": "aurora",
-   "head_font": "inter",
-   "accent": [
-    58,
-    99,
-    201
-   ],
-   "transitions": [
-    "smoothleft",
-    "smoothright"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "score/ocean/before",
-    "number/midnight/scam",
-    "left/crimson/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.legalmatch.com",
-  "brand": "LegalMatch",
-  "kind": "review",
-  "story_url": null,
-  "category": "legal",
-  "title": "LegalMatch Honest Review: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/SKlkGsI0FOw",
-  "format": "pros_cons",
-  "opener": "Ever wonder if finding a trustworthy attorney online's just a massive headache? Here's the catch: LegalMatch promises to",
-  "title_style": "honest",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    216,
-    144,
-    24
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "split",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "crisp",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "split/ocean/worth",
-    "yes_no/charcoal/scam",
-    "stack/crimson/works"
-   ]
-  }
- },
- {
   "date": "2026-11-17",
   "url": "https://axonnic.com",
   "brand": "Axonnic",
@@ -8304,5 +8112,97 @@
    ]
   },
   "youtube": "https://youtu.be/xGXrRQi3ezU"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-has-0-likes-and-0-comments-085404-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes And 0 Comments",
+  "title_base": "This Video Has 0 Likes And 0 Comments",
+  "format": "count",
+  "comment_word": "I BROKE IT",
+  "hook": [
+   "Right now, this video has zero likes and zero comments.",
+   "It's completely untouched... a blank slate.",
+   "Most videos get flooded instantly, but this one is sitting in pure silence."
+  ],
+  "theme": {
+   "thumbs": [
+    "counters",
+    "pill-thumb_outline",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/UsJNctoC92U"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:private-video-085404-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Private Video]",
+  "title_base": "[Private Video]",
+  "format": "error",
+  "comment_word": "LOCKED IN",
+  "hook": [
+   "This video is going private this Sunday.",
+   "Once that happens... the door is locked for good.",
+   "Nobody new will ever be able to find or watch this again."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-lock",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/nLJYqHvLukQ"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-has-0-likes-085404-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 0 Likes",
+  "title_base": "This Video Has 0 Likes",
+  "format": "count",
+  "comment_word": "PROTECT",
+  "hook": [
+   "Right now, this video has exactly 0 likes.",
+   "Most creators beg for millions of likes, but I posted this for a completely different reason.",
+   "I set a secret timer for 24 hours."
+  ],
+  "theme": {
+   "thumbs": [
+    "pill-thumb_outline",
+    "tile-red-thumb_up",
+    "counters"
+   ]
+  },
+  "youtube": "https://youtu.be/v1ej-UWmZwI"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-has-1-view-085404-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Has 1 View",
+  "title_base": "This Video Has 1 View",
+  "format": "count",
+  "comment_word": "FROZEN",
+  "hook": [
+   "Right now, this video has exactly 1 view on your screen.",
+   "But you're not the only person seeing this... the counter is just frozen.",
+   "The algorithm hasn't even registered that you clicked yet."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-bar_chart",
+    "tile-red-visibility",
+    "emoji-bar_chart"
+   ]
+  },
+  "youtube": "https://youtu.be/IDIFzmpSgHI"
  }
 ]
