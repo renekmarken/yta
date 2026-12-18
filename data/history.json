@@ -1,197 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "url": "https://investor.vanguard.com",
-  "brand": "Vanguard",
-  "kind": "review",
-  "story_url": null,
-  "category": "investing",
-  "title": "Vanguard: What to Actually Expect (EXPLAINED)",
-  "youtube": "https://youtu.be/YCH7zRmN_yw",
-  "format": "pros_cons",
-  "opener": "Ever wonder if trusting an investing giant like Vanguard is still worth it? Stick around, because the fine print's comin",
-  "title_style": "expect",
-  "theme": {
-   "mode": "light",
-   "layout": "spotlight",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    180,
-    82,
-    82
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "royal",
-   "thumbs": [
-    "score/royal/expect",
-    "banner/ocean/worth",
-    "stack/emerald/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://rbit.sh",
-  "brand": "rbit",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Rbit: Legit or Overhyped? A Self-Hosted Git Trust Check",
-  "youtube": "https://youtu.be/gz1gSBiIifs",
-  "format": "red_flags",
-  "opener": "Rbit claims it's a blazing fast, self-hosted Git hosting tool written completely in Rust",
-  "title_style": "legit",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "underline",
-   "bg": "gradient",
-   "head_font": "inter",
-   "accent": [
-    192,
-    96,
-    24
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_right",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "digital",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "yes_no/ocean/legit",
-    "score/emerald/scam",
-    "banner/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://www.rocketlawyer.com",
-  "brand": "Rocket Lawyer",
-  "kind": "review",
-  "story_url": null,
-  "category": "legal",
-  "title": "Rocket Lawyer: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/aln99tX-ITE",
-  "format": "who_for",
-  "opener": "Did you know that over thirty-eight million people in the U",
-  "title_style": "before",
-  "theme": {
-   "mode": "light",
-   "layout": "tilt",
-   "frame": "mac_light",
-   "caption": "pill",
-   "bg": "mesh",
-   "head_font": "inter",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "vertopen",
-    "horzopen"
-   ],
-   "intro": "logo_pop",
-   "highlight": "underline",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    94,
-    58
-   ],
-   "cap_anim": "slide_up",
-   "callout": "pill",
-   "music": "chords",
-   "sfx": "minimal",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "score/ocean/before",
-    "yes_no/midnight/scam",
-    "split/charcoal/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
-  "url": "https://surfshark.com",
-  "brand": "Surfshark",
-  "kind": "review",
-  "story_url": null,
-  "category": "vpn-security",
-  "title": "Surfshark: $2.49 Deal, But What's the Catch?",
-  "youtube": "https://youtu.be/8C-s5DyP3ZE",
-  "format": "pros_cons",
-  "opener": "Okay, so Surfshark greets you with a big promise on their homepage, showing off an intro deal starting at two dollars an",
-  "title_style": "before",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "pill",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    12,
-    126,
-    149
-   ],
-   "transitions": [
-    "smoothup",
-    "smoothdown"
-   ],
-   "intro": "headline",
-   "highlight": "underline",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    212,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "ocean",
-   "thumbs": [
-    "left/ocean/before",
-    "stack/royal/scam",
-    "yes_no/violet/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-16",
   "url": "https://mailchimp.com",
   "brand": "Mailchimp",
   "kind": "review",
@@ -8403,5 +8212,97 @@
    ]
   },
   "youtube": "https://youtu.be/o_QqhqRIxpI"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:face-reveal-final-chance-024021-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Face Reveal Final Chance...",
+  "title_base": "Face Reveal Final Chance...",
+  "format": "reveal",
+  "comment_word": "FACE REVEAL",
+  "hook": [
+   "This is literally your very last chance to see my face.",
+   "I'm giving this video just 48 hours to reach the goal.",
+   "If it hits 12,000 likes by then, I will finally do the face reveal."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-face",
+    "tile-red-face",
+    "emoji-face_with_peeking_eye"
+   ]
+  },
+  "youtube": "https://youtu.be/CqWLw9jW7ic"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-disappears-in-1-hour-024021-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Disappears In 1 Hour",
+  "title_base": "This Video Disappears In 1 Hour",
+  "format": "deadline",
+  "comment_word": "MADE IT",
+  "hook": [
+   "In exactly one hour, this video will no longer exist.",
+   "I’m not turning it private... I’m deleting it forever.",
+   "That means if you’re seeing this on your feed, you found it just in time."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
+   ]
+  },
+  "youtube": "https://youtu.be/PViX8KeZdFg"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:this-video-won-t-get-1-000-comments-024021-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "This Video Won't Get 1,000 Comments",
+  "title_base": "This Video Won't Get 1,000 Comments",
+  "format": "goal",
+  "comment_word": "ACCEPTED",
+  "hook": [
+   "There's no way this video reaches 1,000 comments.",
+   "Most people just watch for five seconds and quietly scroll away.",
+   "But I want to run a quick test before this weekend is over."
+  ],
+  "theme": {
+   "thumbs": [
+    "crossed",
+    "tile-red-chat",
+    "pill-chat_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/2_QOy1SMnJk"
+ },
+ {
+  "date": "2026-12-18",
+  "url": "whitescreen:deleted-content-024021-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "VANISHED",
+  "hook": [
+   "This upload is turning into deleted content very soon.",
+   "I'm permanently erasing it from the channel this weekend.",
+   "Once it's gone, no link or search will ever bring it back."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/xGXrRQi3ezU"
  }
 ]
