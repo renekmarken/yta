@@ -1,196 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "url": "https://degla.ai",
-  "brand": "Degla AI",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Degla AI: Autonomous Drones, But What's the Catch?",
-  "youtube": "https://youtu.be/JrW6yo_v5oE",
-  "format": "who_for",
-  "opener": "Ever wonder if typing plain English can actually pilot a drone? Degla AI claims it's turning natural language instructio",
-  "title_style": "scam",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "mac_dark",
-   "caption": "bar",
-   "bg": "spotlight",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "slideup",
-    "slidedown"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "stack",
-   "thumb_accent": [
-    0,
-    214,
-    170
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "magenta",
-   "thumbs": [
-    "stack/magenta/scam",
-    "left/violet/worth",
-    "split/midnight/expect"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://www.discover.com",
-  "brand": "Discover",
-  "kind": "review",
-  "story_url": null,
-  "category": "credit-cards",
-  "title": "Discover Card Review: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/yMbBZNlUdUk",
-  "format": "five_questions",
-  "opener": "Ever wonder if getting a Discover credit card is actually worth all the hype, or just another plastic trap? Alright, we'",
-  "title_style": "fees",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "mac_dark",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    216,
-    72,
-    0
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_up",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "number/violet/fees",
-    "split/charcoal/scam",
-    "banner/crimson/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://appubot.com",
-  "brand": "AppuBot",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "AppuBot: Free Desktop AI, But What's the Catch?",
-  "youtube": "https://youtu.be/Yu_EWIxMJrk",
-  "format": "who_for",
-  "opener": "Here's the catch: AppuBot promises AI teammates that actually click through your desktop apps just like you do",
-  "title_style": "actually",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "mac_dark",
-   "caption": "glass",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    240,
-    120,
-    24
-   ],
-   "transitions": [
-    "zoomin",
-    "fade"
-   ],
-   "intro": "headline",
-   "highlight": "box",
-   "thumb": "number",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "slide_left",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "number/midnight/worth",
-    "laptop/emerald/scam",
-    "score/charcoal/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://www.citi.com",
-  "brand": "Citi",
-  "kind": "review",
-  "story_url": null,
-  "category": "credit-cards",
-  "title": "Citi: Worth Using It? Cash Back and Travel Cards Reviewed",
-  "youtube": "https://youtu.be/z6smXmUH1V8",
-  "format": "five_questions",
-  "opener": "Alright, have you ever seen a banking homepage wave fifty thousand bonus miles right in your face before you even log in",
-  "title_style": "worth",
-  "theme": {
-   "mode": "brand",
-   "layout": "stage",
-   "frame": "mac_dark",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "poppins",
-   "accent": [
-    0,
-    214,
-    170
-   ],
-   "transitions": [
-    "dissolve"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "laptop/midnight/worth_using",
-    "score/violet/scam",
-    "left/ocean/legit"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
   "url": "https://fakemetrics.com",
   "brand": "FakeMetrics",
   "kind": "review",
@@ -8155,5 +7965,97 @@
    ]
   },
   "youtube": "https://youtu.be/10YdfDM_6i4"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:no-access-024428-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[No Access]",
+  "title_base": "[No Access]",
+  "format": "error",
+  "comment_word": "BYPASS",
+  "hook": [
+   "You weren't supposed to have access to this video.",
+   "I set the permissions so nobody on YouTube could click on it.",
+   "But a glitch in the feed broke through the security wall."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-block",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/RPv7SaLgZek"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:don-t-watch-this-video-twice-024428-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Don't Watch This Video Twice",
+  "title_base": "Don't Watch This Video Twice",
+  "format": "dare",
+  "comment_word": "ONE TIME",
+  "hook": [
+   "Whatever you do, don't let this video play a second time.",
+   "Most videos on your feed want you to loop them forever... but this one is a test.",
+   "The moment the timer hits the end, you have to scroll away immediately."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-replay",
+    "tile-red-replay",
+    "tile-dark-replay"
+   ]
+  },
+  "youtube": "https://youtu.be/x8sf8yEGxJc"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:secret-video-024428-2",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Secret Video]",
+  "title_base": "[Secret Video]",
+  "format": "error",
+  "comment_word": "TOP SECRET",
+  "hook": [
+   "If you're watching this right now...",
+   "you just found a hidden test broadcast that was never supposed to be public.",
+   "This clip slipped past the main security filter completely by accident."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-visibility_off",
+    "sad",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/a9Rj05LXzE0"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:removed-video-024428-3",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Removed Video]",
+  "title_base": "[Removed Video]",
+  "format": "error",
+  "comment_word": "REMOVED",
+  "hook": [
+   "I'm removing this video the moment it reaches 5,000 likes.",
+   "Most people want their videos to stay up forever...",
+   "but I want to see how fast you can force me to hit remove."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/5YvpcxC_7JM"
  }
 ]
