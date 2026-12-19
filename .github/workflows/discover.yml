@@ -4,6 +4,8 @@ name: Discover trending products
 # or risk), up to UPLOADS_PER_DAY (default 10) a day, spread over the day. With
 # UPLOAD_MODE=api each video goes to YouTube (unlisted) as soon as it's done.
 # Turn it off: set the repository variable UPLOADS_PER_DAY to 0.
+# PAUSED: the two auto steps below are switched off with `if: false`; put back their old condition
+# (in the comment next to it) to start making videos automatically again.
 # Only while AUTO_KIND is review: every DISCOVER_EVERY_HOURS hours (default 6) it also scans launch
 # sites and news for products launched today / this week (plus trends, charts and an evergreen
 # backlog) and ranks the review queue with new launches first.
@@ -67,7 +69,7 @@ jobs:
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
         run: python discover.py
       - name: How many videos to start now
-        if: steps.due.outputs.run == 'yes'
+        if: false            # automatic videos are PAUSED; was: steps.due.outputs.run == 'yes'
         id: auto
         env:
           UPLOADS_PER_DAY: ${{ vars.UPLOADS_PER_DAY }}
@@ -85,7 +87,7 @@ jobs:
           git commit -m "Update review queue"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
       - name: Start the videos
-        if: steps.due.outputs.run == 'yes' && steps.auto.outputs.count != '0'
+        if: false            # automatic videos are PAUSED; was: steps.due.outputs.run == 'yes' && steps.auto.outputs.count != '0'
         env:
           GH_TOKEN: ${{ github.token }}
           COUNT: ${{ steps.auto.outputs.count }}
