@@ -1,101 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "url": "https://readywhen.com",
-  "brand": "ReadyWhen",
-  "kind": "review",
-  "story_url": null,
-  "category": "legal",
-  "title": "ReadyWhen: $5 Pro Plan, But What's the Catch?",
-  "youtube": "https://youtu.be/UrHjmsyYFYc",
-  "format": "first_look",
-  "opener": "Ever wonder if leaving your important life documents scattered around is actually a terrible idea? ReadyWhen claims it's",
-  "title_style": "scam",
-  "theme": {
-   "mode": "brand",
-   "layout": "side",
-   "frame": "minimal",
-   "caption": "bar",
-   "bg": "gradient",
-   "head_font": "interdisplay",
-   "accent": [
-    0,
-    168,
-    168
-   ],
-   "transitions": [
-    "cut"
-   ],
-   "intro": "split",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "crimson",
-   "thumbs": [
-    "laptop/crimson/scam",
-    "stack/emerald/worth",
-    "left/magenta/truth"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://glifa.app",
-  "brand": "Glifa",
-  "kind": "review",
-  "story_url": null,
-  "category": "saas",
-  "title": "Glifa: $15 Markdown Editor, But What's the Catch?",
-  "youtube": "https://youtu.be/tuKIKlnVx84",
-  "format": "five_questions",
-  "opener": "If you're on Windows or an older Mac, you've gotta stop watching right now 'cause Glifa's only for macOS 15 and up",
-  "title_style": "catch",
-  "theme": {
-   "mode": "dark",
-   "layout": "spotlight",
-   "frame": "minimal",
-   "caption": "pill",
-   "bg": "blurshot",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    94,
-    58
-   ],
-   "transitions": [
-    "wipeleft",
-    "wiperight"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "laptop",
-   "thumb_accent": [
-    0,
-    200,
-    255
-   ],
-   "cap_anim": "fade_up",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "airy",
-   "thumb_palette": "midnight",
-   "thumbs": [
-    "laptop/midnight/catch",
-    "score/charcoal/scam",
-    "stack/crimson/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
   "url": "https://boost.space",
   "brand": "Boost.space",
   "kind": "review",
@@ -7959,5 +7864,51 @@
    ]
   },
   "youtube": "https://youtu.be/Sd2dKUcVxIs"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:this-video-is-upside-down-144502-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "this video is upside down",
+  "title_base": "this video is upside down",
+  "format": "dare",
+  "comment_word": "FLIPPED",
+  "hook": [
+   "Don't turn your phone around.",
+   "If you're reading this right now, you probably flipped your screen upside down... or your brain is just built different.",
+   "I rendered this entire video backwards and upside down for a weird test."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-dark-screen_rotation",
+    "tile-red-screen_rotation",
+    "tile-dark-screen_rotation"
+   ]
+  },
+  "youtube": "https://youtu.be/Lyss_KM5fW8"
+ },
+ {
+  "date": "2026-12-19",
+  "url": "whitescreen:i-m-deleting-this-in-2-days-144502-1",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "I'm Deleting This in 2 Days...",
+  "title_base": "I'm Deleting This in 2 Days...",
+  "format": "deadline",
+  "comment_word": "PROOF",
+  "hook": [
+   "You have exactly forty-eight hours to watch this video.",
+   "When Monday arrives, I'm pressing delete and wiping it from YouTube completely.",
+   "Most people think I'm joking, but the timer is already running down."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-delete",
+    "tile-dark-delete",
+    "emoji-wastebasket"
+   ]
+  },
+  "youtube": "https://youtu.be/-me94PoFq8M"
  }
 ]
