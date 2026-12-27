@@ -1,101 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "url": "https://boost.space",
-  "brand": "Boost.space",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "Boost.space AgentOS: $2,500 AI Agent, But Is It Worth It?",
-  "youtube": "https://youtu.be/pEWQUjeXkIw",
-  "format": "who_for",
-  "opener": "Here's the thing: Boost",
-  "title_style": "scam",
-  "theme": {
-   "mode": "dark",
-   "layout": "stage",
-   "frame": "minimal",
-   "caption": "glass",
-   "bg": "aurora",
-   "head_font": "poppins",
-   "accent": [
-    255,
-    70,
-    140
-   ],
-   "transitions": [
-    "fadeblack"
-   ],
-   "intro": "headline",
-   "highlight": "spotlight",
-   "thumb": "number",
-   "thumb_accent": [
-    0,
-    230,
-    160
-   ],
-   "cap_anim": "slide_left",
-   "callout": "card",
-   "music": "chords",
-   "sfx": "warm",
-   "thumb_palette": "emerald",
-   "thumbs": [
-    "number/emerald/scam",
-    "stack/royal/worth",
-    "laptop/charcoal/good"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://www.webull.com",
-  "brand": "Webull",
-  "kind": "review",
-  "story_url": null,
-  "category": "investing",
-  "title": "Webull: $0 Commissions, But What's the Catch?",
-  "youtube": "https://youtu.be/PISyGDclW0c",
-  "format": "red_flags",
-  "opener": "Okay, have you ever seen a trading platform let you trade eligible options before and after regular market hours? Webull",
-  "title_style": "expect",
-  "theme": {
-   "mode": "brand",
-   "layout": "tilt",
-   "frame": "floating",
-   "caption": "tag",
-   "bg": "blurshot",
-   "head_font": "inter",
-   "accent": [
-    29,
-    100,
-    240
-   ],
-   "transitions": [
-    "radial",
-    "fade"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "left",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "punchy",
-   "thumb_palette": "violet",
-   "thumbs": [
-    "left/violet/expect",
-    "stack/royal/scam",
-    "laptop/ocean/worth"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
   "url": "https://www.wellsfargo.com",
   "brand": "Wells Fargo",
   "kind": "review",
@@ -7910,5 +7815,51 @@
    ]
   },
   "youtube": "https://youtu.be/-me94PoFq8M"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "whitescreen:own-private-video-143837-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Private video",
+  "title_base": "Private video",
+  "format": "goal",
+  "comment_word": "PRIVATE",
+  "hook": [
+   "This video is going private in the next few hours.",
+   "So if you’re watching this right now... you’re one of the very few who found it.",
+   "Before it disappears completely, I want to see who made it here."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-help",
+    "tile-dark-help",
+    "tile-red-help"
+   ]
+  },
+  "youtube": "https://youtu.be/Y9KDxkGYGXI"
+ },
+ {
+  "date": "2026-12-27",
+  "url": "whitescreen:deleted-content-143837-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Deleted Content]",
+  "title_base": "[Deleted Content]",
+  "format": "error",
+  "comment_word": "VANISHED",
+  "hook": [
+   "This upload is turning into deleted content very soon.",
+   "I'm permanently erasing it from the channel this weekend.",
+   "Once it's gone, no link or search will ever bring it back."
+  ],
+  "theme": {
+   "thumbs": [
+    "sad",
+    "tile-red-delete",
+    "glitch"
+   ]
+  },
+  "youtube": "https://youtu.be/xKjdN_DFCXg"
  }
 ]
