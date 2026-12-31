@@ -1,102 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "url": "https://www.wellsfargo.com",
-  "brand": "Wells Fargo",
-  "kind": "review",
-  "story_url": null,
-  "category": "banking-apps",
-  "title": "Wells Fargo Honest Review: $0 Fees, But What's the Catch?",
-  "youtube": "https://youtu.be/vux0UgLGoSs",
-  "format": "red_flags",
-  "opener": "Here's the thing: Wells Fargo dangles a sweet zero percent intro APR for twenty-one months on select cards, which sounds",
-  "title_style": "honest",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "floating",
-   "caption": "tag",
-   "bg": "spotlight",
-   "head_font": "interdisplay",
-   "accent": [
-    200,
-    53,
-    53
-   ],
-   "transitions": [
-    "hblur",
-    "fade"
-   ],
-   "intro": "split",
-   "highlight": "box",
-   "thumb": "yes_no",
-   "thumb_accent": [
-    255,
-    230,
-    0
-   ],
-   "cap_anim": "drop",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "soft",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "yes_no/charcoal/worth",
-    "split/emerald/scam",
-    "number/midnight/good"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
-  "url": "https://clipspal.com",
-  "brand": "ClipsPal",
-  "kind": "review",
-  "story_url": null,
-  "category": "ai-tools",
-  "title": "ClipsPal: $59 Lifetime AI Editor, But What's the Catch?",
-  "youtube": "https://youtu.be/47BzPbVX7ek",
-  "format": "red_flags",
-  "opener": "Alright, have you ever seen a software homepage claim it can cut thirty-eight failed takes and one hundred eleven silenc",
-  "title_style": "expect",
-  "theme": {
-   "mode": "brand",
-   "layout": "full",
-   "frame": "mac_dark",
-   "caption": "tag",
-   "bg": "mesh",
-   "head_font": "interdisplay",
-   "accent": [
-    192,
-    72,
-    24
-   ],
-   "transitions": [
-    "slideleft",
-    "slideright"
-   ],
-   "intro": "logo_pop",
-   "highlight": "box",
-   "thumb": "score",
-   "thumb_accent": [
-    255,
-    90,
-    60
-   ],
-   "cap_anim": "slide_right",
-   "callout": "glass",
-   "music": "chords",
-   "sfx": "playful",
-   "thumb_palette": "charcoal",
-   "thumbs": [
-    "score/charcoal/expect",
-    "banner/midnight/worth",
-    "laptop/magenta/scam"
-   ]
-  }
- },
- {
-  "date": "2026-11-17",
   "url": "https://meowdisplay.app",
   "brand": "MeowDisplay",
   "kind": "review",
@@ -7861,5 +7765,51 @@
    ]
   },
   "youtube": "https://youtu.be/xKjdN_DFCXg"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "whitescreen:own-don-t-watch-this-in-2027-because-im-goin-171727-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "Don't Watch This in 2027",
+  "title_base": "Don't Watch This in 2027",
+  "format": "dare",
+  "comment_word": "NOT 2027",
+  "hook": [
+   "Don't watch this video in 2027.",
+   "Because if you're watching this in the future, something went completely wrong.",
+   "I'm actually deleting this video very soon."
+  ],
+  "theme": {
+   "thumbs": [
+    "tile-red-help",
+    "tile-dark-help",
+    "tile-red-help"
+   ]
+  },
+  "youtube": "https://youtu.be/t0t1MaiT2_k"
+ },
+ {
+  "date": "2026-12-31",
+  "url": "whitescreen:cursed-video-171727-0",
+  "brand": "",
+  "kind": "whitescreen",
+  "title": "[Cursed Video]",
+  "title_base": "[Cursed Video]",
+  "format": "error",
+  "comment_word": "UNLOCKED",
+  "hook": [
+   "You just stumbled onto the most cursed upload on my channel.",
+   "And there’s a reason it showed up on your feed today.",
+   "I’m running a weird experiment with this video."
+  ],
+  "theme": {
+   "thumbs": [
+    "glitch",
+    "sad",
+    "tile-dark-error_outline"
+   ]
+  },
+  "youtube": "https://youtu.be/Vp2_Ek0heks"
  }
 ]
