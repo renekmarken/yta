@@ -7768,17 +7768,17 @@
  },
  {
   "date": "2026-12-31",
-  "url": "whitescreen:own-don-t-watch-this-in-2027-because-im-goin-171727-0",
+  "url": "whitescreen:own-don-t-watch-this-in-2027-because-im-goin-172855-0",
   "brand": "",
   "kind": "whitescreen",
-  "title": "Don't Watch This in 2027",
-  "title_base": "Don't Watch This in 2027",
+  "title": "Don't Watch This In The Future...",
+  "title_base": "Don't Watch This In The Future...",
   "format": "dare",
-  "comment_word": "NOT 2027",
+  "comment_word": "TOO LATE",
   "hook": [
-   "Don't watch this video in 2027.",
-   "Because if you're watching this in the future, something went completely wrong.",
-   "I'm actually deleting this video very soon."
+   "If you're watching this in the future, you're already too late.",
+   "I'm deleting this video very soon.",
+   "In fact, I'm taking it down in just 24 hours."
   ],
   "theme": {
    "thumbs": [
@@ -7787,29 +7787,29 @@
     "tile-red-help"
    ]
   },
-  "youtube": "https://youtu.be/t0t1MaiT2_k"
+  "youtube": "https://youtu.be/JDzEq6gvvYg"
  },
  {
   "date": "2026-12-31",
-  "url": "whitescreen:cursed-video-171727-0",
+  "url": "whitescreen:watch-this-before-it-s-gone-172855-0",
   "brand": "",
   "kind": "whitescreen",
-  "title": "[Cursed Video]",
-  "title_base": "[Cursed Video]",
-  "format": "error",
-  "comment_word": "UNLOCKED",
+  "title": "Watch This Before It's Gone...",
+  "title_base": "Watch This Before It's Gone...",
+  "format": "deadline",
+  "comment_word": "MADE IT",
   "hook": [
-   "You just stumbled onto the most cursed upload on my channel.",
-   "And there’s a reason it showed up on your feed today.",
-   "I’m running a weird experiment with this video."
+   "This video only exists for the next twenty-four hours.",
+   "Tomorrow, I'm completely taking it down.",
+   "Once it's gone, nobody will ever be able to find it again."
   ],
   "theme": {
    "thumbs": [
-    "glitch",
-    "sad",
-    "tile-dark-error_outline"
+    "tile-red-hourglass",
+    "tile-dark-hourglass",
+    "emoji-hourglass_not_done"
    ]
   },
-  "youtube": "https://youtu.be/Vp2_Ek0heks"
+  "youtube": "https://youtu.be/hZE5_qk90fs"
  }
 ]
